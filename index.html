@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <title>Termo Stone: термопанелі під замовлення</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Термопанелі під камінь для фасаду будинку. Виготовляємо у Добровеличківці під ваш колір. Панелі з утеплювачем 5 або 10 см. Доставка можлива за рахунок замовника.">
+<meta name="description" content="Термопанелі під камінь і під клінкер для фасаду будинку. Виготовляємо у Добровеличківці під ваш колір. Панелі з утеплювачем 5 або 10 см. Доставка можлива за рахунок замовника.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Termo Stone: термопанелі під замовлення">
-<meta property="og:description" content="Термопанелі під камінь для фасаду будинку. Виготовляємо у Добровеличківці під ваш колір. Панелі з утеплювачем 5 або 10 см. Доставка можлива за рахунок замовника.">
+<meta property="og:description" content="Термопанелі під камінь і під клінкер для фасаду будинку. Виготовляємо у Добровеличківці під ваш колір. Панелі з утеплювачем 5 або 10 см. Доставка можлива за рахунок замовника.">
 <meta property="og:image" content="https://karina13230.github.io/termo-stone/img/hero.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -115,6 +115,7 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 .rev{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;border-top:2px solid var(--ink);padding:12px 0;margin-bottom:16px;font-weight:700}.rev span:last-child{font-weight:800}
 .sum{border-top:2px solid var(--ink);margin-top:18px;padding-top:18px}
 .sum output{font-variant-numeric:tabular-nums;display:block;font-weight:900;font-size:clamp(40px,5.4vw,70px);line-height:1;letter-spacing:-.04em}
+.sum output.ask{font-size:clamp(30px,3.6vw,46px)}
 .sum p{font-size:15px;margin:8px 0 18px}
 #said{min-height:24px;font-size:15px;margin:10px 0 0}
 #req{width:100%;margin-top:10px;font:500 16px/1.5 Montserrat,sans-serif;padding:12px;border:0;border-radius:12px}
@@ -156,6 +157,9 @@ details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;alig
 .steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:50px;background:var(--amber);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-weight:800;margin-bottom:14px}
 .steps h3{margin-bottom:6px}
 
+.clk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ph{display:grid;grid-template-columns:1.25fr 1fr;grid-auto-rows:clamp(150px,17vw,250px);gap:var(--gap)}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:20px}
 .tgc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:clamp(40px,5vw,64px);padding:clamp(24px,3.4vw,44px);border-radius:var(--R);background:var(--coal);color:#fff}
 .tgc>div{flex:1 1 320px}.tgc h3{font-weight:900;font-size:clamp(24px,2.8vw,36px);line-height:1.1;letter-spacing:-.02em;margin-bottom:10px}.tgc p{max-width:46ch}
 
@@ -202,7 +206,7 @@ footer :focus-visible{outline-color:var(--ink)}
  header .chip{display:none}
  .bar{position:sticky;bottom:0;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;font-size:14px;line-height:1.35;border-radius:20px 20px 0 0}
  .bar b{color:var(--amber);font-size:16px}.bar strong{flex:none;border-radius:99px;background:var(--amber);color:var(--ink);padding:13px 18px}
- .made{grid-template-columns:minmax(0,1fr)}.x3d{--d:58px;height:370px}.obj{--W:190px;transform:translate(6%,-9%) rotateX(-20deg) rotateY(-36deg)}.duo img{height:140px}
+ .made,.clk{grid-template-columns:minmax(0,1fr)}.ph{grid-auto-rows:42vw}.x3d{--d:58px;height:370px}.obj{--W:190px;transform:translate(6%,-9%) rotateX(-20deg) rotateY(-36deg)}.duo img{height:140px}
  .steps{grid-template-columns:1fr 1fr}.ways,.ship{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
@@ -256,7 +260,7 @@ footer :focus-visible{outline-color:var(--ink)}
  <div class="tool">
   <div class="look">
    <canvas id="wall" width="1530" height="1260" role="img" aria-label="Фото будинку, фасад якого показано в обраних кольорах"></canvas>
-   <fieldset><legend>Стіна: <span id="n1"></span></legend><div class="sw" id="s1"></div></fieldset>
+   <fieldset><legend>Стіна: <span id="n1"></span></legend><div class="sw" id="s1"></div><p class="lab" style="margin:16px 0 10px">Під клінкерну цеглу</p><div class="sw" id="s1k"></div></fieldset>
    <fieldset><legend>Кути, цоколь, вікна: <span id="n2"></span></legend><div class="sw" id="s2"></div></fieldset>
    <p class="hint">Кольори й дах на фото змінено на комп’ютері. Це лише частина палітри, а екран трохи змінює відтінок, тому остаточний колір узгоджуйте за зразком.</p>
   </div>
@@ -300,6 +304,15 @@ footer :focus-visible{outline-color:var(--ink)}
    <div><dt>Відкоси</dt><dd>теплі, у колір фасаду</dd></div>
   </dl>
   <div class="duo"><img src="img/sand.jpg" alt="Кольорова крихта на аркуші утеплювача" loading="lazy"><img src="img/stack.jpg" alt="Готові панелі різної товщини у цеху" loading="lazy"></div></div>
+</div></section>
+
+<section class="band" id="clinker" style="padding-top:0"><div class="wrap clk">
+ <div class="txt"><h2>Термопанелі під клінкерну цеглу</h2>
+  <p class="lead">Якщо вам ближчий вигляд цегляної кладки, обирайте фактуру під клінкер. Вона з того самого матеріалу, що й решта наших панелей, із рельєфом і виразними швами.</p>
+  <p class="lead">Сім варіантів: від світлої й теракотової цегли з підпалом до графітової. Їх можна поєднати з панелями під камінь на кутах і цоколі.</p>
+  <p class="lead"><b>Вартість панелей під клінкер назве менеджер.</b></p>
+  <div class="acts" style="margin-top:26px"><a class="btn" href="#price" id="try">Приміряти на будинку</a></div></div>
+ <div class="ph"><img src="img/c1.jpg" alt="Коричневі панелі під цеглу зі світлим швом" loading="lazy"><img src="img/c2.jpg" alt="Теракотові панелі з темним підпалом" loading="lazy"><img src="img/c3.jpg" alt="Бежеві панелі з темним швом" loading="lazy"><img src="img/c4.jpg" alt="Графітові панелі" loading="lazy"></div>
 </div></section>
 
 <section class="tm" id="tm"><img src="img/tm.jpg" alt="Свідоцтво на торговельну марку № 370975 на тлі стіни з термопанелей" loading="lazy">
@@ -420,10 +433,13 @@ $('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 
 const cols=[['31','#a07e53','Однотон 31, пісочний'],['67','#a67c14','Однотон 67, гірчичний'],['33','#a2553f','Однотон 33, теракотовий'],['60','#684833','Однотон 60, коричневий'],['66','#5a2318','Однотон 66, червоно-бурий'],['65','#3d1a17','Однотон 65, темно-вишневий'],['62','#a0a19f','Однотон 62, світло-сірий'],['32','#565755','Однотон 32, графітовий'],
- ['m22',0,'Малюнок 22, бежевий камінь'],['m7',0,'Малюнок 7, пісковик'],['m21',0,'Малюнок 21, коричневий камінь'],['m17',0,'Малюнок 17, світлий мармур'],['m14',0,'Малюнок 14, темний мармур'],['m6',0,'Малюнок 6, сірий камінь']];
+ ['m22',0,'Малюнок 22, бежевий камінь'],['m7',0,'Малюнок 7, пісковик'],['m21',0,'Малюнок 21, коричневий камінь'],['m17',0,'Малюнок 17, світлий мармур'],['m14',0,'Малюнок 14, темний мармур'],['m6',0,'Малюнок 6, сірий камінь'],
+ // фактура під клінкер: лише для стіни, ціна за запитом
+ ['k1',0,'Під клінкер, теракотовий із темним підпалом'],['k7',0,'Під клінкер, світлий із коричневим підпалом'],['k3',0,'Під клінкер, бежевий із темним швом'],['k4',0,'Під клінкер, сіро-рожевий із коричневим швом'],['k5',0,'Під клінкер, коричневий зі світлим швом'],['k6',0,'Під клінкер, рудий із темним швом'],['k2',0,'Під клінкер, графітовий']];
+const brick=k=>k[0]==='k';
 const by=Object.fromEntries(cols.map(c=>[c[0],c])), pics={};
-const sw=(p,def)=>cols.map(([k,c,t])=>`<label title="${t}" style="background:${c||`url(img/t${k.slice(1)}.jpg) center/cover`}"><input type="radio" name="${p}" id="${p}-${k}" value="${k}" aria-label="${t}"${k===def?' checked':''}></label>`).join('');
-$('s1').innerHTML=sw('w','m22');$('s2').innerHTML=sw('c','65');
+const sw=(p,def,kl)=>cols.filter(c=>brick(c[0])===!!kl).map(([k,c,t])=>`<label title="${t}" style="background:${c||`url(img/${brick(k)?k:'t'+k.slice(1)}.jpg) center/cover`}"><input type="radio" name="${p}" id="${p}-${k}" value="${k}" aria-label="${t}"${k===def?' checked':''}></label>`).join('');
+$('s1').innerHTML=sw('w','m22');$('s1k').innerHTML=sw('w','',1);$('s2').innerHTML=sw('c','65');
 const val=n=>document.querySelector(`input[name=${n}]:checked`).value;
 
 // Фото справжнього будинку: house2.jpg без кольору панелей, wall/trim.webp це світлотінь і маска стіни та кутів,
@@ -435,7 +451,7 @@ let drawn=false,turn=0,relay=0;
 async function paint(){
  const my=++turn,ks=[val('w'),val('c')];
  try{
-  const[h,...m]=await Promise.all(['house2.jpg','wall.webp','trim.webp'].map(pic)),t=await Promise.all(ks.map(k=>by[k][1]||pic('t'+k.slice(1)+'.jpg')));
+  const[h,...m]=await Promise.all(['house2.jpg',brick(ks[0])?'wallc.webp':'wall.webp','trim.webp'].map(pic)),t=await Promise.all(ks.map(k=>by[k][1]||pic((brick(k)?k:'t'+k.slice(1))+'.jpg')));
   if(my!==turn)return;
   const old=drawn?mk():0;if(old)old.getContext('2d').drawImage(cv,0,0);
   const n=now_.getContext('2d');n.drawImage(h,0,0);
@@ -456,13 +472,14 @@ const num=i=>Math.max(0,parseFloat($(i).value)||0), dec=n=>(Math.round(n*10)/10)
 // відкоси: два боки й верх кожного вікна та дверей
 const reveal=()=>num('wq')*(num('ww')+2*num('wh'))+num('dq')*(num('dw')+2*num('dh'));
 function calc(){
- const t=val('t'),a=parseFloat($('area').value),ok=a>0,m=reveal(),dep=val('dep'),rc=Math.round(m*2*(REVEAL[dep]||0));
+ const t=val('t'),a=parseFloat($('area').value),ok=a>0,kl=brick(val('w')),m=reveal(),dep=val('dep'),rc=Math.round(m*2*(REVEAL[dep]||0));
  $('rl').textContent=m?`Відкоси: ${dec(m)} м`:'Відкоси';
  $('rp').textContent=!m?'вкажіть вікна й двері':rc?fmt(rc)+' грн':'ціну назве менеджер';
  $('n1').textContent=by[val('w')][2];$('n2').textContent=by[val('c')][2];
- if(ok)count(a*PRICE[t]+rc,' грн');else{cancelAnimationFrame(roll);shown=0;$('tot').textContent='Вкажіть площу'}
- $('expl').textContent=ok?`${a.toLocaleString('uk-UA')} м² × ${PRICE[t]} грн, це приблизно ${fmt(Math.ceil(a*2))} панелей без запасу на підрізку. ${rc?'Разом із відкосами, без монтажу й доставки.':'Лише панелі, без відкосів, монтажу й доставки.'}${promo?'':' Ціна орієнтовна, актуальну підтвердить менеджер.'}`:'Приблизного числа вистачить.';
- msg=`Вітаю! Хочу порахувати термопанелі.\n${ok?'Площа стін: '+a.toLocaleString('uk-UA')+' м²\n':''}Утеплювач: ${t} см\nСтіна: ${by[val('w')][2]}\nКути й цоколь: ${by[val('c')][2]}${m?`\nВікна: ${num('wq')} шт., ${dec(num('ww'))} × ${dec(num('wh'))} м\nДвері: ${num('dq')} шт., ${dec(num('dw'))} × ${dec(num('dh'))} м\nВідкоси: приблизно ${dec(m)} м, глибина ${+dep?dep+' см':'інша'}`:''}${ok?'\nРозрахунок на сайті: '+fmt(a*PRICE[t]+rc)+(rc?' грн за панелі та відкоси':' грн за панелі без відкосів'):''}\nНаселений пункт: `;
+ $('p5').textContent=kl?'за запитом':PRICE[5]+' грн/м²';$('p10').textContent=kl?'за запитом':PRICE[10]+' грн/м²';$('tot').classList.toggle('ask',kl);
+ if(kl){cancelAnimationFrame(roll);shown=0;$('tot').textContent='Ціна за запитом'}else if(ok)count(a*PRICE[t]+rc,' грн');else{cancelAnimationFrame(roll);shown=0;$('tot').textContent='Вкажіть площу'}
+ $('expl').textContent=kl?`Панелі під клінкер рахуємо окремо. Надішліть запит, і менеджер назве вартість${ok?` для ${a.toLocaleString('uk-UA')} м²`:''}.`:ok?`${a.toLocaleString('uk-UA')} м² × ${PRICE[t]} грн, це приблизно ${fmt(Math.ceil(a*2))} панелей без запасу на підрізку. ${rc?'Разом із відкосами, без монтажу й доставки.':'Лише панелі, без відкосів, монтажу й доставки.'}${promo?'':' Ціна орієнтовна, актуальну підтвердить менеджер.'}`:'Приблизного числа вистачить.';
+ msg=`Вітаю! Хочу порахувати термопанелі.\n${ok?'Площа стін: '+a.toLocaleString('uk-UA')+' м²\n':''}Утеплювач: ${t} см\nСтіна: ${by[val('w')][2]}\nКути й цоколь: ${by[val('c')][2]}${m?`\nВікна: ${num('wq')} шт., ${dec(num('ww'))} × ${dec(num('wh'))} м\nДвері: ${num('dq')} шт., ${dec(num('dw'))} × ${dec(num('dh'))} м\nВідкоси: приблизно ${dec(m)} м, глибина ${+dep?dep+' см':'інша'}`:''}${kl?'\nПотрібна ціна панелей під клінкер.':ok?'\nРозрахунок на сайті: '+fmt(a*PRICE[t]+rc)+(rc?' грн за панелі та відкоси':' грн за панелі без відкосів'):''}\nНаселений пункт: `;
  $('tg').href=`https://t.me/${TG}?text=${encodeURIComponent(msg)}`;
  if(!$('req').hidden)$('req').value=msg;
 }
@@ -471,6 +488,7 @@ addEventListener('input',e=>{
  if(!own&&['per','hgt','wq','ww','wh','dq','dw','dh'].includes(id)){const p=num('per'),h=num('hgt');if(p&&h)$('area').value=Math.max(1,Math.round((p*h-num('wq')*num('ww')*num('wh')-num('dq')*num('dw')*num('dh'))*10)/10)}
  if(e.target.name==='w'||e.target.name==='c')paint();calc();$('said').textContent='';
 });
+$('try').addEventListener('click',()=>{if(!brick(val('w')))$('w-k1').click()});
 $('f').addEventListener('submit',async e=>{e.preventDefault();
  try{await navigator.clipboard.writeText(msg);$('said').textContent='Запит скопійовано. Вставте його в повідомлення та додайте фото будинку.'}
  catch{$('req').hidden=false;$('req').value=msg;$('req').focus();$('req').select();$('said').textContent='Скопіюйте текст нижче й надішліть нам разом із фото будинку.'}});
