@@ -89,12 +89,17 @@ dialog .btn{min-height:44px}
 .tool{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);margin-top:36px;align-items:start}
 fieldset{border:0;margin:0 0 26px;padding:0}
 legend,.lab{font-weight:700;padding:0;margin-bottom:10px;display:block}
-.sw{display:flex;flex-wrap:wrap;gap:8px}
-.sw label{position:relative;width:56px;height:56px;border-radius:14px;transition:scale .2s;cursor:pointer;background-size:cover;background-position:center}
-.sw input,.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.sw label:hover{scale:1.06}
-.sw label:has(:checked){outline:3px solid #fff;outline-offset:2px}
-.sw label:has(:focus-visible),.seg label:has(:focus-visible){outline:3px solid var(--amber);outline-offset:3px}
+.seg.part label{border-color:#ffffff40;color:#fff;overflow-wrap:anywhere}.seg.part b{font-size:14px;font-weight:600;color:#c9cdce}.part span{font-weight:700}
+.seg.part label:has(:checked){background:var(--amber);border-color:var(--amber);color:var(--ink)}.seg.part label:has(:checked) b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative;padding:9px 15px;border-radius:99px;background:#ffffff1a;font-size:15px;font-weight:600;line-height:1.35;cursor:pointer;transition:background .2s,color .2s}
+.chips label:hover{background:#ffffff33}.chips label:has(:checked){background:#fff;color:var(--ink)}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:14px 10px}
+.pal label{position:relative;font-size:13px;line-height:1.3;cursor:pointer}.pal img{display:block;width:100%;height:auto;aspect-ratio:2;object-fit:cover;border-radius:10px;margin-bottom:7px;background:#ffffff1a;transition:scale .2s}
+.pal b{display:block;font-weight:700}.pal label:hover img{scale:1.04}.pal label:has(:checked) img{outline:3px solid #fff;outline-offset:2px}
+.pal input,.chips input,.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pal label:has(:focus-visible) img,.chips label:has(:focus-visible),.seg label:has(:focus-visible){outline:3px solid var(--amber);outline-offset:3px}
+.seg.part label:has(:focus-visible){outline-color:#fff}
+@media(min-height:760px){#wall{position:sticky;top:88px;z-index:2;box-shadow:0 0 0 10px var(--coal)}}
 .hint{font-size:14px;color:#c9cdce;margin-top:8px}
 .sheet .btn{background:var(--ink);border-color:var(--ink);color:#fff}.sheet .btn.line{background:transparent;color:var(--ink)}
 .sheet{background:var(--amber);color:var(--ink);border-radius:var(--R);padding:clamp(22px,3vw,36px)}
@@ -214,7 +219,7 @@ footer :focus-visible{outline-color:var(--ink)}
  .opens thead th{font-size:13px;letter-spacing:-.02em}.opens tr>:first-child{width:62px}
  .steps{grid-template-columns:minmax(0,1fr)}
  .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.steps li::before{grid-row:1/3}
- .acts .btn,.sheet .btn{width:100%}.sw label{width:52px;height:52px}.logo img{width:118px;height:auto}.tel{padding:11px 14px;font-size:15px}
+ .acts .btn,.sheet .btn{width:100%}.logo img{width:118px;height:auto}.tel{padding:11px 14px;font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -256,13 +261,16 @@ footer :focus-visible{outline-color:var(--ink)}
 
 <section class="band pick" id="price"><div class="wrap">
  <h2>Зберіть свій фасад і дізнайтеся ціну</h2>
- <p class="lead">Оберіть колір, і він одразу з’явиться на фото нашого справжнього об’єкта.</p>
+ <p class="lead">Оберіть колір із каталогу, і він одразу з’явиться на фото нашого справжнього об’єкта.</p>
  <div class="tool">
   <div class="look">
    <canvas id="wall" width="1530" height="1260" role="img" aria-label="Фото будинку, фасад якого показано в обраних кольорах"></canvas>
-   <fieldset><legend>Стіна: <span id="n1"></span></legend><div class="sw" id="s1"></div><p class="lab" style="margin:16px 0 10px">Під клінкерну цеглу</p><div class="sw" id="s1k"></div></fieldset>
-   <fieldset><legend>Відкоси, кути, цоколь: <span id="n2"></span></legend><div class="sw" id="s2"></div><p class="lab" style="margin:16px 0 10px">Під клінкерну цеглу</p><div class="sw" id="s2k"></div></fieldset>
-   <p class="hint">Кольори й дах на фото змінено на комп’ютері. Це лише частина палітри, а екран трохи змінює відтінок, тому остаточний колір узгоджуйте за зразком.</p>
+   <fieldset><legend>Що змінюємо</legend><div class="seg part">
+    <label><input type="radio" name="part" value="w" checked autocomplete="off"><b>Стіна</b><span id="n1"></span></label>
+    <label><input type="radio" name="part" value="c" autocomplete="off"><b>Відкоси, кути, цоколь</b><span id="n2"></span></label></div></fieldset>
+   <fieldset><legend>Колір із каталогу</legend><div class="chips" id="grp"></div></fieldset>
+   <fieldset aria-label="Зразки кольорів"><div class="pal" id="pal"></div></fieldset>
+   <p class="hint">Кольори й дах на фото змінено на комп’ютері. Екран трохи змінює відтінок, тому остаточний колір узгоджуйте за зразком.</p>
   </div>
   <form class="sheet" id="f">
    <fieldset><legend>Товщина утеплювача</legend><div class="seg">
@@ -309,7 +317,7 @@ footer :focus-visible{outline-color:var(--ink)}
 <section class="band" id="clinker" style="padding-top:0"><div class="wrap clk">
  <div class="txt"><h2>Термопанелі під клінкерну цеглу</h2>
   <p class="lead">Якщо вам ближчий вигляд цегляної кладки, обирайте фактуру під клінкер. Вона з того самого матеріалу, що й решта наших панелей, із рельєфом і виразними швами.</p>
-  <p class="lead">Сім варіантів: від світлої й теракотової цегли з підпалом до графітової. Фактуру можна зробити і на стінах, і на відкосах, або поєднати з панелями під камінь.</p>
+  <p class="lead">Десять варіантів: від світлої й теракотової цегли з підпалом до графітової. Фактуру можна зробити і на стінах, і на відкосах, або поєднати з панелями під камінь.</p>
   <p class="lead"><b>Вартість панелей під клінкер назве менеджер.</b></p>
   <div class="acts" style="margin-top:26px"><a class="btn" href="#price" id="try">Приміряти на будинку</a></div></div>
  <div class="ph"><img src="img/c1.jpg" alt="Коричневі панелі під цеглу зі світлим швом" loading="lazy"><img src="img/c2.jpg" alt="Теракотові панелі з темним підпалом" loading="lazy"><img src="img/c3.jpg" alt="Бежеві панелі з темним швом" loading="lazy"><img src="img/c4.jpg" alt="Графітові панелі" loading="lazy"></div>
@@ -432,18 +440,24 @@ let shown=0,roll=0;const count=(n,tail)=>{cancelAnimationFrame(roll);const a=sho
 $('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const w=works[b.dataset.i];$('dimg').src=`img/${w[0]}.jpg`;$('dimg').alt=$('dcap').textContent=w[2];$('dlg').showModal()});
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 
-const cols=[['31','#a07e53','Однотон 31, пісочний'],['67','#a67c14','Однотон 67, гірчичний'],['33','#a2553f','Однотон 33, теракотовий'],['60','#684833','Однотон 60, коричневий'],['66','#5a2318','Однотон 66, червоно-бурий'],['65','#3d1a17','Однотон 65, темно-вишневий'],['62','#a0a19f','Однотон 62, світло-сірий'],['32','#565755','Однотон 32, графітовий'],
- ['m22',0,'Малюнок 22, бежевий камінь'],['m7',0,'Малюнок 7, пісковик'],['m21',0,'Малюнок 21, коричневий камінь'],['m17',0,'Малюнок 17, світлий мармур'],['m14',0,'Малюнок 14, темний мармур'],['m6',0,'Малюнок 6, сірий камінь'],
- // фактура під клінкер: ціна за запитом
- ['k1',0,'Під клінкер, теракотовий із темним підпалом'],['k7',0,'Під клінкер, світлий із коричневим підпалом'],['k3',0,'Під клінкер, бежевий із темним швом'],['k4',0,'Під клінкер, сіро-рожевий із коричневим швом'],['k5',0,'Під клінкер, коричневий зі світлим швом'],['k6',0,'Під клінкер, рудий із темним швом'],['k2',0,'Під клінкер, графітовий']];
-const brick=k=>k[0]==='k';
-const by=Object.fromEntries(cols.map(c=>[c[0],c])), pics={};
-const sw=(p,def,kl)=>cols.filter(c=>brick(c[0])===!!kl).map(([k,c,t])=>`<label title="${t}" style="background:${c||`url(img/${brick(k)?k:'t'+k.slice(1)}.jpg) center/cover`}"><input type="radio" name="${p}" id="${p}-${k}" value="${k}" aria-label="${t}"${k===def?' checked':''}></label>`).join('');
-$('s1').innerHTML=sw('w','m22');$('s1k').innerHTML=sw('w','',1);$('s2').innerHTML=sw('c','65');$('s2k').innerHTML=sw('c','',1);
-const val=n=>document.querySelector(`input[name=${n}]:checked`).value;
+// Кольори з каталогу: група, серія, [номер, назва, суцільний колір]. Зразки img/s, текстури для фото img/v
+const cat=[
+ ["Однотонні","mn",[[31,"Пісок","#9d7c51"],[71,"Охра","#7a5538"],[67,"Гірчиця","#a87d13"],[70,"Персик","#ba9f8f"],[33,"Теракота","#a2573f"],[60,"Каштан","#6a4836"],[66,"Бордо","#5c241a"],[65,"Вишня","#37120c"],[62,"Попіл","#a2a2a2"],[61,"Сталь","#6a6a6a"],[32,"Графіт","#555553"],[34,"Антрацит","#212121"],[30,"Оливка","#948f54"],[35,"Трава","#799855"],[69,"Море","#3d7f9a"],[68,"Фіалка","#745ca5"]]],
+ ["Світлі","km",[[1,"Зимова гілка"],[2,"Золота нитка"],[5,"Чорнильний вир"],[8,"Карамельне мереживо"],[10,"Березова кора"],[17,"Гірський туман"],[20,"Зимове поле"],[27,"Журавлина"],[41,"Кора платана"],[42,"Рожева глина"],[45,"Біла скеля"],[50,"Контраст"],[52,"Шоколадний мармур"],[53,"Перлина"],[56,"Снігова гілка"],[59,"Молоко з медом"],[69,"Зимове море"],[70,"Морозна кава"]]],
+ ["Бежеві","km",[[80,"Рожевий пісок"],[22,"Дюна"],[74,"Золотий пісок"],[7,"Сухий степ"],[44,"Теплий пісок"],[68,"Пшеничне поле"],[48,"Стиглий колос"],[29,"Лимонна кора"],[57,"Липень"],[13,"Золота ніч"],[67,"Мед"],[54,"Соняшник"],[55,"Літній луг"],[15,"Бурштин"],[31,"Каньйон"],[28,"Тигровий"]]],
+ ["Коричневі","km",[[21,"Кавова хвиля"],[34,"Лісова стежка"],[4,"Какао"],[47,"Кориця"],[78,"Дубова кора"],[79,"Червона кора"],[75,"Гіркий шоколад"],[32,"Сливовий попіл"],[33,"Зоряна ніч"],[58,"Вишневе золото"],[61,"Жар-птиця"],[16,"Осіння мозаїка"],[35,"Жарини"],[46,"Черепиця"],[49,"Захід сонця"],[77,"Апельсинова скеля"]]],
+ ["Сірі й чорні","km",[[37,"Іній"],[18,"Бетон"],[36,"Паморозь"],[30,"Срібна нитка"],[12,"Старий мур"],[11,"Грозова хмара"],[14,"Карпатський потік"],[23,"Сіра річка"],[43,"Торф"],[25,"Мокрий асфальт"],[9,"Гірський граніт"],[3,"Нічний дощ"],[63,"Оливкова тінь"],[73,"Мідний графіт"],[6,"Вулкан"],[51,"Базальт"],[71,"Осінній вогонь"],[64,"Темна бронза"],[65,"Вечірній степ"],[40,"Нічне місто"],[26,"Чорна крига"],[39,"Блискавка"],[60,"Чорне золото"]]],
+ ["Яскраві","km",[[19,"Маки"],[72,"Рубін"],[24,"Лаванда"],[62,"Синя ніч"],[38,"Небо і пісок"],[76,"Лагуна"],[66,"Смарагд"]]],
+ ["Під клінкер","kl",[[1,"Жар"],[7,"Береза"],[8,"Ранок"],[3,"Вершки"],[4,"Туман"],[9,"Димар"],[5,"Горіх"],[6,"Глина"],[10,"Бургунд"],[2,"Вугілля"]]]];
+const brick=k=>k.startsWith('kl'),SER={km:'КМ',mn:'МН',kl:'КЛ'},by={},sel={w:'km22',c:'mn65'},pics={};   // kl: фактура під клінкер, ціна за запитом
+cat.forEach(([,s,l],i)=>l.forEach(([n,t,c])=>by[s+n]=[i,c,`${SER[s]}-${String(n).padStart(2,0)}`,t]));
+const val=n=>sel[n]||document.querySelector(`input[name=${n}]:checked`).value,name=k=>by[k][2]+' '+by[k][3],full=k=>name(k)+(brick(k)?' (під клінкер)':'');
+$('grp').innerHTML=cat.map((c,i)=>`<label><input type="radio" name="grp" value="${i}" autocomplete="off">${c[0]}</label>`).join('');
+const samples=()=>{const[,s,l]=cat[val('grp')],now=sel[val('part')];$('pal').innerHTML=l.map(([n])=>{const k=s+n;return`<label><input type="radio" name="col" id="p-${k}" value="${k}"${k===now?' checked':''}><img src="img/s/${s.toUpperCase()+n}.jpg" alt="" width="264" height="132" loading="lazy"><b>${by[k][2]}</b>${by[k][3]}</label>`}).join('')};
+const open_=()=>{document.querySelectorAll('[name=grp]')[by[sel[val('part')]][0]].checked=true;samples()};open_();
 
 // Фото справжнього будинку: house2.jpg без кольору панелей, wall/trim.webp це світлотінь і маска стіни та кутів,
-// t*.jpg це малюнки каменю, розкладені по швах цього фасаду. Q: панелі в кадрі (4 кути й затримка появи)
+// інші файли в img/v це зразки каталогу, розкладені по швах цього фасаду. Q: панелі в кадрі (4 кути й затримка появи)
 const cv=$('wall'),g=cv.getContext('2d'),VW=1530,VH=1260,Q=[[-10,1031,97,1069,97,963,-10,934,0],[97,1069,225,1115,225,998,97,963,19],[225,1115,381,1171,381,1041,225,998,45],[381,1171,564,1236,564,1091,381,1041,76],[-57,921,41,948,41,846,-57,828,75],[41,948,157,980,157,869,41,846,83],[157,980,299,1018,299,896,157,869,106],[299,1018,473,1066,473,929,299,896,134],[473,1066,564,1091,564,947,473,929,169],[-10,837,97,857,97,751,-10,739,150],[97,857,225,882,225,765,97,751,169],[225,882,381,912,381,782,225,765,195],[381,912,564,947,564,802,381,782,226],[-57,734,41,745,41,644,-57,641,225],[41,745,157,758,157,647,41,644,233],[157,758,299,773,299,650,157,647,256],[299,773,473,792,473,655,299,650,284],[473,792,564,802,564,657,473,655,319],[-10,642,97,645,97,539,-10,545,300],[97,645,225,648,225,532,97,539,319],[225,648,381,652,381,523,225,532,345],[381,652,564,657,564,513,381,523,376],[-57,548,41,542,41,441,-57,454,375],[41,542,157,536,157,425,41,441,383],[157,536,299,528,299,405,157,425,406],[299,528,473,518,473,381,299,405,434],[473,518,564,513,564,368,473,381,469],[-10,448,97,433,97,327,-10,351,450],[97,433,225,415,225,299,97,327,469],[225,415,381,393,381,264,225,299,495],[381,393,564,368,564,223,381,264,526],[-57,361,41,339,41,238,-57,268,525],[41,339,157,313,157,202,41,238,533],[157,313,299,282,299,160,157,202,556],[299,282,473,244,473,107,299,160,584],[569,1378,745,1301,745,1170,569,1234,113],[745,1301,891,1237,891,1117,745,1170,149],[891,1237,1015,1183,1015,1072,891,1117,178],[1015,1183,1121,1136,1121,1034,1015,1072,203],[1121,1136,1213,1096,1213,1001,1121,1034,224],[1213,1096,1293,1061,1293,971,1213,1001,242],[1293,1061,1364,1030,1364,946,1293,971,258],[1364,1030,1428,1003,1428,923,1364,946,272],[1428,1003,1484,978,1484,902,1428,923,285],[564,1236,661,1201,661,1064,564,1092,187],[661,1201,821,1143,821,1018,661,1064,207],[821,1143,955,1094,955,979,821,1018,239],[955,1094,1070,1053,1070,946,955,979,266],[1070,1053,1169,1017,1169,918,1070,946,289],[1169,1017,1255,986,1255,893,1169,918,308],[1255,986,1330,958,1330,871,1255,893,326],[1330,958,1397,934,1397,852,1330,871,341],[1397,934,1457,912,1457,835,1397,852,354],[564,1092,569,1091,569,947,564,948,262],[569,1091,745,1040,745,909,569,947,263],[745,1040,891,998,891,878,745,909,299],[891,998,1015,962,1015,852,891,878,328],[1015,962,1121,931,1121,829,1015,852,353],[1121,931,1213,905,1213,809,1121,829,374],[1213,905,1293,882,1293,792,1213,809,392],[1293,882,1364,861,1364,777,1293,792,408],[1364,861,1428,843,1428,763,1364,777,422],[1428,843,1484,827,1484,751,1428,763,435],[564,948,661,927,661,791,564,804,337],[661,927,821,893,821,768,661,791,357],[821,893,955,864,955,750,821,768,389],[955,864,1070,840,1070,734,955,750,416],[1070,840,1169,819,1169,720,1070,734,439],[1169,819,1255,800,1255,708,1169,720,458],[1255,800,1330,784,1330,697,1255,708,476],[1330,784,1397,770,1397,688,1330,697,491],[1397,770,1457,757,1457,680,1397,688,504],[564,804,569,804,569,660,564,660,412],[569,804,745,779,745,648,569,660,413],[745,779,891,759,891,639,745,648,449],[891,759,1015,741,1015,631,891,639,478],[1015,741,1121,726,1121,624,1015,631,503],[1121,726,1213,714,1213,618,1121,624,524],[1213,714,1293,702,1293,613,1213,618,542],[1293,702,1364,693,1364,608,1293,613,558],[1364,693,1428,684,1428,604,1364,608,572],[1428,684,1484,676,1484,600,1428,604,585],[564,660,661,654,661,517,564,516,487],[661,654,821,644,821,519,661,517,507],[821,644,955,635,955,520,821,519,539],[955,635,1070,627,1070,521,955,520,566],[1070,627,1169,621,1169,522,1070,521,589],[1169,621,1255,615,1255,523,1169,522,608],[1255,615,1330,610,1330,523,1255,523,626],[1330,610,1397,606,1397,524,1330,523,641],[1397,606,1457,602,1457,525,1397,524,654],[564,516,569,516,569,373,564,372,562],[569,516,745,518,745,387,569,373,563],[745,518,891,519,891,400,745,387,599],[891,519,1015,521,1015,410,891,400,628],[1015,521,1121,521,1121,419,1015,410,653],[1121,521,1213,522,1213,427,1121,419,674],[1213,522,1293,523,1293,433,1213,427,692],[1293,523,1364,524,1364,439,1293,433,708],[1364,524,1428,524,1428,445,1364,439,722],[1428,524,1484,525,1484,449,1428,445,735],[564,372,661,380,661,244,564,229,637],[661,380,821,394,821,269,661,244,657],[821,394,955,405,955,290,821,269,689],[955,405,1070,415,1070,308,955,290,716],[1070,415,1169,423,1169,324,1070,308,739],[1169,423,1255,430,1255,338,1169,324,758],[1255,430,1330,436,1330,350,1255,338,776],[1330,436,1397,442,1397,360,1330,350,791],[1397,442,1457,447,1457,370,1397,360,804]];
 const pic=n=>pics[n]??=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src='img/v/'+n});
 const mk=()=>{const c=document.createElement('canvas');c.width=VW;c.height=VH;return c},tmp=mk(),tx=tmp.getContext('2d'),now_=mk();
@@ -451,7 +465,7 @@ let drawn=false,turn=0,relay=0;
 async function paint(){
  const my=++turn,ks=[val('w'),val('c')];
  try{
-  const[h,...m]=await Promise.all(['house2.jpg',brick(ks[0])?'wallc.webp':'wall.webp',brick(ks[1])?'trimc.webp':'trim.webp'].map(pic)),t=await Promise.all(ks.map(k=>by[k][1]||pic((brick(k)?'b':'t')+k.slice(1)+'.jpg')));
+  const[h,...m]=await Promise.all(['house2.jpg',brick(ks[0])?'wallc.webp':'wall.webp',brick(ks[1])?'trimc.webp':'trim.webp'].map(pic)),t=await Promise.all(ks.map(k=>by[k][1]||pic(k+'.webp')));
   if(my!==turn)return;
   const old=drawn?mk():0;if(old)old.getContext('2d').drawImage(cv,0,0);
   const n=now_.getContext('2d');n.drawImage(h,0,0);
@@ -476,20 +490,20 @@ function calc(){
  
  $('rl').textContent=m?`Відкоси: ${dec(m)} м`:'Відкоси';
  $('rp').textContent=!m?'вкажіть вікна й двері':rc?fmt(rc)+' грн':'ціну назве менеджер';
- $('n1').textContent=by[val('w')][2];$('n2').textContent=by[val('c')][2];
+ $('n1').textContent=name(sel.w);$('n2').textContent=name(sel.c);
  $('p5').textContent=kl?'за запитом':PRICE[5]+' грн/м²';$('p10').textContent=kl?'за запитом':PRICE[10]+' грн/м²';$('tot').classList.toggle('ask',kl);
  if(kl){cancelAnimationFrame(roll);shown=0;$('tot').textContent='Ціна за запитом'}else if(ok)count(a*PRICE[t]+rc,' грн');else{cancelAnimationFrame(roll);shown=0;$('tot').textContent='Вкажіть площу'}
  $('expl').textContent=kl?`Панелі під клінкер рахуємо окремо. Надішліть запит, і менеджер назве вартість${ok?` для ${a.toLocaleString('uk-UA')} м²`:''}.`:ok?`${a.toLocaleString('uk-UA')} м² × ${PRICE[t]} грн, це приблизно ${fmt(Math.ceil(a*2))} панелей без запасу на підрізку. ${rc?'Разом із відкосами, без монтажу й доставки.':'Лише панелі, без відкосів, монтажу й доставки.'}${promo?'':' Ціна орієнтовна, актуальну підтвердить менеджер.'}`:'Приблизного числа вистачить.';
- msg=`Вітаю! Хочу порахувати термопанелі.\n${ok?'Площа стін: '+a.toLocaleString('uk-UA')+' м²\n':''}Утеплювач: ${t} см\nСтіна: ${by[val('w')][2]}\nВідкоси, кути, цоколь: ${by[val('c')][2]}${m?`\nВікна: ${num('wq')} шт., ${dec(num('ww'))} × ${dec(num('wh'))} м\nДвері: ${num('dq')} шт., ${dec(num('dw'))} × ${dec(num('dh'))} м\nВідкоси: приблизно ${dec(m)} м, глибина ${+dep?dep+' см':'інша'}`:''}${kl?'\nПотрібна ціна панелей під клінкер.':ok?'\nРозрахунок на сайті: '+fmt(a*PRICE[t]+rc)+(rc?' грн за панелі та відкоси':' грн за панелі без відкосів'):''}\nНаселений пункт: `;
+ msg=`Вітаю! Хочу порахувати термопанелі.\n${ok?'Площа стін: '+a.toLocaleString('uk-UA')+' м²\n':''}Утеплювач: ${t} см\nСтіна: ${full(sel.w)}\nВідкоси, кути, цоколь: ${full(sel.c)}${m?`\nВікна: ${num('wq')} шт., ${dec(num('ww'))} × ${dec(num('wh'))} м\nДвері: ${num('dq')} шт., ${dec(num('dw'))} × ${dec(num('dh'))} м\nВідкоси: приблизно ${dec(m)} м, глибина ${+dep?dep+' см':'інша'}`:''}${kl?'\nПотрібна ціна панелей під клінкер.':ok?'\nРозрахунок на сайті: '+fmt(a*PRICE[t]+rc)+(rc?' грн за панелі та відкоси':' грн за панелі без відкосів'):''}\nНаселений пункт: `;
  $('tg').href=`https://t.me/${TG}?text=${encodeURIComponent(msg)}`;
  if(!$('req').hidden)$('req').value=msg;
 }
 addEventListener('input',e=>{
  const id=e.target.id;if(id==='area')own=true;if(id==='per'||id==='hgt')own=false;
  if(!own&&['per','hgt','wq','ww','wh','dq','dw','dh'].includes(id)){const p=num('per'),h=num('hgt');if(p&&h)$('area').value=Math.max(1,Math.round((p*h-num('wq')*num('ww')*num('wh')-num('dq')*num('dw')*num('dh'))*10)/10)}
- if(e.target.name==='w'||e.target.name==='c')paint();calc();$('said').textContent='';
+ const f=e.target.name;if(f==='part')open_();if(f==='grp')samples();if(f==='col'){sel[val('part')]=e.target.value;paint()}calc();$('said').textContent='';
 });
-$('try').addEventListener('click',()=>{if(!brick(val('w')))$('w-k1').click()});
+$('try').addEventListener('click',()=>{document.querySelector('[name=part]').checked=true;if(!brick(sel.w)){sel.w='kl1';paint();calc()}open_()});
 $('f').addEventListener('submit',async e=>{e.preventDefault();
  try{await navigator.clipboard.writeText(msg);$('said').textContent='Запит скопійовано. Вставте його в повідомлення та додайте фото будинку.'}
  catch{$('req').hidden=false;$('req').value=msg;$('req').focus();$('req').select();$('said').textContent='Скопіюйте текст нижче й надішліть нам разом із фото будинку.'}});
