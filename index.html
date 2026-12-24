@@ -45,10 +45,10 @@ nav a:hover{color:var(--amber)}
 
 .hero{position:relative;margin:0 var(--gap);padding-top:var(--gap)}
 .shot{position:relative;border-radius:var(--R);overflow:hidden;background:#4a2c20;color:#fff;min-height:min(860px,calc(100svh - 96px));display:flex;align-items:center}
-.shot img,.shot canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.shot img,.shot canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
 .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,19,17,.9),rgba(24,19,17,.74) 34%,rgba(24,19,17,.1) 66%,transparent)}
 .shot .wrap{position:relative;z-index:1;width:100%;padding-top:112px;padding-bottom:150px}
-h1{font-weight:900;font-size:clamp(40px,6.1vw,92px);line-height:.98;letter-spacing:-.04em;text-wrap:balance;max-width:9.6em}
+h1{font-weight:900;font-size:clamp(40px,6.1vw,92px);line-height:.98;letter-spacing:-.04em;text-wrap:balance;max-width:7.6em}
 .shot .sub{font-size:clamp(18px,1.6vw,22px);line-height:1.45;font-weight:600;margin:22px 0 30px;max-width:27em}
 /* пропозиція: жовта термопанель із шаром пінопласту знизу */
 .offer{position:relative;z-index:2;max-width:1240px;width:calc(100% - 2*clamp(12px,3vw,40px));margin:-104px auto 0;border-radius:var(--R);padding-bottom:20px;background:#f1f2ee radial-gradient(circle at 5px 5px,#cdd1cb 1.6px,transparent 2.4px) 0 0/11px 11px;box-shadow:0 26px 50px -22px rgba(20,14,10,.55)}
@@ -190,7 +190,7 @@ footer :focus-visible{outline-color:var(--ink)}
  .tool,.faq,footer .wrap{grid-template-columns:minmax(0,1fr)}
  :root{--gap:8px;--R:24px}
  header .wrap{height:58px;padding:0 6px 0 16px;gap:10px}
- .shot{min-height:min(620px,78svh);align-items:flex-end}.shot img,.shot canvas{object-position:88% 0}
+ .shot{min-height:min(620px,78svh);align-items:flex-end}.shot img,.shot canvas{object-position:50% 0}
  .shot::after{background:linear-gradient(transparent 22%,rgba(24,19,17,.6) 52%,rgba(24,19,17,.92))}
  .shot .wrap{padding:230px 18px 66px}.shot .btn.line{display:none}.shot .sub{margin:14px 0 20px}
  .offer{margin-top:-44px;width:calc(100% - 20px);padding-bottom:14px}
@@ -225,10 +225,10 @@ footer :focus-visible{outline-color:var(--ink)}
 
 <main id="top">
 <section class="hero">
- <div class="shot" id="shot"><img id="photo" src="img/hero.jpg" alt="Фасад із коричневих термопанелей Termo Stone під камінь: кут із рустами та вікно у світлому обрамленні">
+ <div class="shot" id="shot"><picture><source media="(max-width:900px)" srcset="img/hero-m.jpg" width="1290" height="1891"><img id="photo" src="img/hero.jpg" alt="Фасад із коричневих термопанелей Termo Stone під камінь: кут із рустами та вікно у світлому обрамленні"></picture>
   <div class="wrap">
-   <h1 id="h1">Термопанелі за цінами цього року</h1>
-   <p class="sub" id="sub">Замовляйте до <span id="until">31 грудня</span>, монтуйте навесні. Готові панелі можуть зберігатися у нас.</p>
+   <h1 id="h1">Термопанелі за цінами 2026 року</h1>
+   <p class="sub" id="sub">Замовляйте до <span id="until">1 лютого</span>, монтуйте навесні. Готові панелі можуть зберігатися у нас.</p>
    <div class="acts"><a class="btn" href="#price" id="cta">Порахувати за цією ціною</a><a class="btn line" href="#works">Подивитися роботи</a></div>
   </div></div>
  <div class="offer"><div>
@@ -359,7 +359,8 @@ footer :focus-visible{outline-color:var(--ink)}
 {
 // ===== Тут змінюються ціни та дата акції =====
 const PRICE = {5: 780, 10: 880};      // грн за м², лише панелі
-const PROMO_UNTIL = '2026-12-31';     // останній день акції; після нього жовта смуга зникає сама
+const PRICE_YEAR = 2026;              // рік, за цінами якого продаємо
+const PROMO_UNTIL = '2027-01-31';     // останній день акції («до 1 лютого»); після нього жовта смуга зникає сама
 const REVEAL = {11: 140, 19: 170};    // відкоси: глибина в см і ціна в грн за 0,5 метра
 const REVEAL_RANGE = [100, 220];      // від і до, грн за 0,5 метра
 const TG = 'termostone2019';
@@ -367,7 +368,7 @@ const TG = 'termostone2019';
 const $=i=>document.getElementById(i), fmt=n=>Math.round(n).toLocaleString('uk-UA');
 const [y,m,d]=PROMO_UNTIL.split('-').map(Number), END=new Date(PROMO_UNTIL+'T23:59:59+02:00');
 const promo=new Date()<END, dn=n=>n%10===1&&n%100!==11?'день':[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?'дні':'днів';
-$('until').textContent=new Date(y,m-1,d).toLocaleDateString('uk-UA',{day:'numeric',month:'long'});
+$('until').textContent=new Date(y,m-1,d+1).toLocaleDateString('uk-UA',{day:'numeric',month:'long'});
 $('c5').textContent=PRICE[5];$('c10').textContent=PRICE[10];$('bp').textContent=PRICE[5];
 $('p5').textContent=PRICE[5]+' грн/м²';$('p10').textContent=PRICE[10]+' грн/м²';$('diff').textContent=PRICE[10]-PRICE[5];
 for(const k in REVEAL)$('r'+k).textContent=REVEAL[k]+' грн';
@@ -375,13 +376,13 @@ for(const k in REVEAL)$('r'+k).textContent=REVEAL[k]+' грн';
 if(!promo){document.querySelectorAll('[data-promo]').forEach(e=>e.hidden=true);$('h1').textContent='Теплий фасад під камінь для вашого будинку';$('sub').textContent='Утеплення й новий вигляд стін одним матеріалом. Актуальну ціну підтвердить менеджер.';$('cta').textContent='Порахувати вартість'}
 else{const tick=()=>{const l=Math.max(0,END-Date.now())/1000|0,D=l/86400|0,p=n=>String(n).padStart(2,'0');
  $('cd').textContent=D;$('cdw').textContent=dn(D);$('ch').textContent=p(l/3600%24|0);$('cm').textContent=p(l/60%60|0);$('cs').textContent=p(l%60);
- const t=D?`Ще ${D} ${dn(D)} за ціною ${y} року`:`Останній день за ціною ${y} року`;for(const e of[document.querySelector('.chip'),$('bd')])if(e.textContent!==t)e.textContent=t;
+ const t=D?`Ще ${D} ${dn(D)} за ціною ${PRICE_YEAR} року`:`Останній день за ціною ${PRICE_YEAR} року`;for(const e of[document.querySelector('.chip'),$('bd')])if(e.textContent!==t)e.textContent=t;
  if(!l)location.reload()};tick();setInterval(tick,1000)}
 
 // стіна з фото: ряди зсунуті, як панелі на фасаді. h = пів панелі, f = на всю ширину телефона
 const works=[
  ['n-graphite','','Перший поверх у графіті','20% 50%'],['n-ochre','f','Охристий будинок із коричневими кутами'],['n-grey','','Двоповерхова стіна в сірому','50% 38%'],
- ['n-porch','h','Окремий вхід','50% 60%'],['house','f','Будинок з мансардою'],['n-red','','Панель під червоний камінь','30% 50%'],['n-corner','h','Пісочна стіна, чорні кути'],
+ ['n-porch','h','Окремий вхід','50% 60%'],['house','f','Будинок з мансардою'],['n-red','','Панель під червоний камінь','30% 50%'],['frame','h','Обрамлення дверей'],
  ['door','','Вхідна група'],['beige','f','Контрастні кути й цоколь'],['wall','','Липняжка: було і стало','30% 50%'],
  ['corner','h','Кут із рустами'],['orange','','Два малюнки на одній стіні','20% 50%'],0,['green','h','Під зелений мармур','50% 45%']];
 $('gal').innerHTML=works.map((w,i)=>w?`<button type="button" class="${w[1]}" data-i="${i}"><img src="img/${w[0]}.jpg" alt="" loading="lazy" style="object-position:${w[3]||'50% 50%'}"><span>${w[2]}</span></button>`:`<a class="you" href="#price"><strong>Наступним може бути ваш будинок</strong><u>Підібрати колір</u></a>`).join('');
