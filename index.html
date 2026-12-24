@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Termo Stone: термопанелі під замовлення</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Термопанелі під камінь для фасаду будинку. Виготовляємо у Добровеличківці під ваш колір. Панелі з утеплювачем 5 або 10 см. Доставка можлива за рахунок замовника.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Termo Stone: термопанелі під замовлення">
+<meta property="og:description" content="Термопанелі під камінь для фасаду будинку. Виготовляємо у Добровеличківці під ваш колір. Панелі з утеплювачем 5 або 10 см. Доставка можлива за рахунок замовника.">
+<meta property="og:image" content="https://karina13230.github.io/termo-stone/img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--coal:#2a2f31;--coal2:#383e40;--amber:#fbb034;--grey:#65696a;--ink:#23282a;--mist:#eceeee;--white:#fff;--R:28px;--r:16px;--gap:12px;--out:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--white);color:var(--ink);font:500 16px/1.6 Montserrat,"Segoe UI",sans-serif;overflow-x:clip}
+img,canvas{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h2{font-weight:900;font-size:clamp(30px,4.8vw,60px);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+h3{font-weight:700;font-size:20px;line-height:1.3}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.lead{max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;transition:background .2s,transform .2s;border:2px solid var(--amber);background:var(--amber);color:var(--ink);font:700 16px/1.2 Montserrat,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn:hover{background:#ffc566;border-color:#ffc566}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.line:hover{border-color:var(--amber)}
+
+header{position:sticky;top:var(--gap);z-index:5;height:0;color:#fff}
+header .wrap{display:flex;align-items:center;gap:26px;height:64px;max-width:1264px;width:calc(100% - 4*var(--gap));padding:0 10px 0 22px;border-radius:99px;background:rgba(35,40,42,.92);backdrop-filter:blur(16px) saturate(1.3);transform:translateY(var(--gap))}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--amber);margin-right:auto;min-height:44px}
+.logo svg{width:34px;height:37px}.logo b{font-size:15px;font-weight:600;align-self:flex-start;margin:7px 0 0 -6px}
+.chip{background:var(--amber);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none;padding:9px 16px;border-radius:99px;white-space:nowrap}
+[hidden]{display:none!important}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}
+nav a:hover{color:var(--amber)}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap;padding:11px 18px;border-radius:99px;background:rgba(255,255,255,.12)}.tel:hover{background:rgba(255,255,255,.22)}
+
+.hero{position:relative;margin:0 var(--gap);padding-top:var(--gap)}
+.shot{position:relative;border-radius:var(--R);overflow:hidden;background:#4a2c20;color:#fff;min-height:min(860px,calc(100svh - 96px));display:flex;align-items:center}
+.shot img,.shot canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,19,17,.9),rgba(24,19,17,.74) 34%,rgba(24,19,17,.1) 66%,transparent)}
+.shot .wrap{position:relative;z-index:1;width:100%;padding-top:112px;padding-bottom:150px}
+h1{font-weight:900;font-size:clamp(40px,6.1vw,92px);line-height:.98;letter-spacing:-.04em;text-wrap:balance;max-width:9.6em}
+.shot .sub{font-size:clamp(18px,1.6vw,22px);line-height:1.45;font-weight:600;margin:22px 0 30px;max-width:27em}
+/* пропозиція: жовта термопанель із шаром пінопласту знизу */
+.offer{position:relative;z-index:2;max-width:1240px;width:calc(100% - 2*clamp(12px,3vw,40px));margin:-104px auto 0;border-radius:var(--R);padding-bottom:20px;background:#f1f2ee radial-gradient(circle at 5px 5px,#cdd1cb 1.6px,transparent 2.4px) 0 0/11px 11px;box-shadow:0 26px 50px -22px rgba(20,14,10,.55)}
+.offer>div{background:var(--amber);border-radius:var(--R);padding:clamp(20px,2.4vw,32px) clamp(20px,3vw,40px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 36px}
+.cost{display:flex;flex-wrap:wrap;gap:10px 36px}
+.cost div{white-space:nowrap}.cost b{font-weight:900;font-size:clamp(56px,6.4vw,92px);line-height:.95;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.cost span{display:inline-block;font-weight:700;font-size:16px;line-height:1.25;margin-left:8px}
+.clock{background:var(--coal);color:#fff;border-radius:20px;padding:14px 22px 16px}
+.clock p{font-weight:700;font-size:15px;line-height:1.3;margin-bottom:8px}
+.clock ol{display:flex;gap:16px;list-style:none;font-variant-numeric:tabular-nums}
+.clock li{text-align:center;font-size:13px;line-height:1.2;overflow:hidden}.clock li b{display:block;font-weight:900;font-size:36px;line-height:1;color:var(--amber);min-width:1.4em}
+.sheet :focus-visible{outline-color:var(--ink)}
+
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 32px;padding-top:44px;padding-bottom:0}
+.facts li{font-weight:500;font-size:15px;line-height:1.45}.facts b{display:block;font-weight:800;font-size:20px;line-height:1.25;margin-bottom:2px}
+
+.wall-g{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);margin:40px var(--gap) 0}
+.wall-g>*{grid-column:span 4;height:clamp(230px,24vw,400px);position:relative;border:0;padding:0;margin:0;font:inherit;color:#fff;overflow:hidden;background:var(--coal);border-radius:20px;transition:translate .7s var(--out),opacity .4s,scale .7s var(--out)}
+.wall-g>.wait{translate:0 -46px;scale:1.05;opacity:0}
+.wall-g>.h{grid-column:span 2}
+.wall-g button{cursor:zoom-in}
+.wall-g img{width:100%;height:100%;object-fit:cover;transition:scale .6s var(--out)}.wall-g button:hover img{scale:1.05}
+.wall-g button span{position:absolute;inset:auto 0 0;padding:44px 16px 13px;text-align:left;font-weight:700;font-size:15px;line-height:1.3;background:linear-gradient(transparent,rgba(20,24,25,.86))}
+.wall-g button:focus-visible{outline-offset:-6px;outline-width:5px}
+.wall-g .you{background:var(--amber);color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:16px;align-items:flex-start;padding:24px;text-decoration:none}
+.you strong{font-weight:900;font-size:clamp(24px,2.5vw,36px);line-height:1.08;letter-spacing:-.02em}
+.you u{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
+dialog{border-radius:var(--R);border:0;padding:0;background:var(--coal);color:#fff;max-width:min(1100px,94vw);max-height:94vh}
+dialog::backdrop{background:rgba(15,18,19,.86)}
+dialog img{max-height:78vh;width:auto;margin:auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 12px 12px 18px;font-weight:600}
+dialog .btn{min-height:44px}
+
+.pick{background:var(--coal);color:#fff;border-radius:var(--R);margin:clamp(56px,8vw,104px) var(--gap) 0;padding-bottom:clamp(56px,8vw,104px)}
+.look{position:sticky;top:96px}
+#wall{width:100%;height:auto;margin-bottom:24px;background:#6d6a62;aspect-ratio:1530/1260;border-radius:20px}
+.tool{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);margin-top:36px;align-items:start}
+fieldset{border:0;margin:0 0 26px;padding:0}
+legend,.lab{font-weight:700;padding:0;margin-bottom:10px;display:block}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw label{position:relative;width:56px;height:56px;border-radius:14px;transition:scale .2s;cursor:pointer;background-size:cover;background-position:center}
+.sw input,.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.sw label:hover{scale:1.06}
+.sw label:has(:checked){outline:3px solid #fff;outline-offset:2px}
+.sw label:has(:focus-visible),.seg label:has(:focus-visible){outline:3px solid var(--amber);outline-offset:3px}
+.hint{font-size:14px;color:#c9cdce;margin-top:8px}
+.sheet .btn{background:var(--ink);border-color:var(--ink);color:#fff}.sheet .btn.line{background:transparent;color:var(--ink)}
+.sheet{background:var(--amber);color:var(--ink);border-radius:var(--R);padding:clamp(22px,3vw,36px)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg label{border-radius:var(--r);transition:background .2s,color .2s;position:relative;border:2px solid var(--ink);padding:12px 14px;line-height:1.35}
+.seg.three{grid-template-columns:repeat(3,minmax(0,1fr))}.seg.three label{padding:10px 11px}
+.seg b{display:block;font-weight:700}
+.seg label:has(:checked){border-color:var(--ink);background:var(--ink);color:#fff}
+.num{border-radius:12px;width:100%;height:52px;padding:0 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);font:700 18px Montserrat,sans-serif}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;font-size:14px;line-height:1.35;padding:4px 0 8px}
+.dims .num{margin-top:6px}
+.dims.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opens{margin:18px 0 0}.opens p{font-size:14px;line-height:1.45;margin-bottom:10px}
+.opens table{width:100%;border-collapse:collapse;table-layout:fixed}.opens th{font-size:14px;font-weight:600;text-align:left;padding:0 6px 6px 0;line-height:1.25}
+.opens tbody th{font-size:16px;font-weight:700;padding:0 8px 0 0}.opens td{padding:4px 0 4px 6px}.opens thead th+th{padding-left:6px}
+.opens .num{padding:0 8px}
+.rev{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;border-top:2px solid var(--ink);padding:12px 0;margin-bottom:16px;font-weight:700}.rev span:last-child{font-weight:800}
+.sum{border-top:2px solid var(--ink);margin-top:18px;padding-top:18px}
+.sum output{font-variant-numeric:tabular-nums;display:block;font-weight:900;font-size:clamp(40px,5.4vw,70px);line-height:1;letter-spacing:-.04em}
+.sum p{font-size:15px;margin:8px 0 18px}
+#said{min-height:24px;font-size:15px;margin:10px 0 0}
+#req{width:100%;margin-top:10px;font:500 16px/1.5 Montserrat,sans-serif;padding:12px;border:0;border-radius:12px}
+
+.made{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+/* панель у розрізі: --o від 0 (зібрана) до 1 (розкрита) */
+.x3d{--o:1;--d:92px;position:relative;height:clamp(380px,43vw,580px);border-radius:var(--R);background:var(--mist);perspective:1500px;display:grid;place-items:center;overflow:hidden}
+.obj{--W:clamp(210px,28vw,400px);width:var(--W);height:calc(var(--W)*.62);position:relative;transform-style:preserve-3d;transform:translate(calc(var(--W)*.04),-3%) rotateX(-20deg) rotateY(-36deg)}
+.box{position:absolute;inset:0;transform-style:preserve-3d;transition:--d .4s}
+.box i{position:absolute}
+.box .fr{inset:0;transform:translateZ(calc(var(--z)/2))}
+.box .rt{top:0;height:100%;width:var(--z);left:calc(100% - var(--z)/2);transform:rotateY(90deg)}
+.box .tp{left:0;width:100%;height:var(--z);top:calc(var(--z)/-2);transform:rotateX(90deg)}
+.foam{--z:var(--d);transform:translateZ(calc(var(--o)*-70px))}
+.foam i{background:#fafaf7 radial-gradient(circle at 6px 6px,#dcdfd9 2px,transparent 3px) 0 0/13px 13px}.foam .rt{background-color:#dfe2dc;}.foam .tp{background-color:#fff}
+.coat{--z:12px;transform:translateZ(calc(var(--d)/2 + 6px + var(--o)*110px))}
+.coat .fr{background:url(img/t21.jpg) center/cover}.coat .rt{background:#4e3222}.coat .tp{background:#a07352}
+.x3d p{position:absolute;font-weight:700;font-size:15px;line-height:1.35;max-width:46%}
+.x3d p span{display:block;font-weight:500}
+.x3d .a{left:24px;bottom:20px}.x3d .b{right:24px;top:20px;text-align:right}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:26px}
+.duo img{width:100%;height:170px;object-fit:cover;border-radius:20px}
+.spec{margin-top:26px}
+.spec div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px;padding:12px 0;border-top:1px solid #cfd3d4}
+.spec dt{color:#4b5254}.spec dd{font-weight:700}
+
+.tm{background:var(--amber);color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:var(--R);overflow:hidden;margin:0 var(--gap) var(--gap)}
+.tm img{width:100%;height:100%;min-height:380px;max-height:620px;object-fit:cover;object-position:60% 40%}
+.tm div{padding:clamp(36px,6vw,88px) max(clamp(16px,4vw,40px),calc((100vw - 1240px)/2 + 40px)) clamp(36px,6vw,88px) clamp(20px,5vw,72px);align-self:center}
+.tm p{margin-top:18px;font-size:18px;max-width:44ch}.tm .no{font-weight:900;font-size:clamp(26px,3vw,40px);letter-spacing:-.02em;line-height:1.15}
+.bar{display:none}
+.go{background:var(--coal);color:#fff;border-radius:var(--R);margin:0 var(--gap)}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
+.ways h3{color:var(--amber);margin-bottom:8px}
+.ship{margin-top:44px;padding-top:28px;border-top:1px solid #596062;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:36px}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:50px;background:var(--amber);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-weight:800;margin-bottom:14px}
+.steps h3{margin-bottom:6px}
+
+.tgc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:clamp(40px,5vw,64px);padding:clamp(24px,3.4vw,44px);border-radius:var(--R);background:var(--coal);color:#fff}
+.tgc>div{flex:1 1 320px}.tgc h3{font-weight:900;font-size:clamp(24px,2.8vw,36px);line-height:1.1;letter-spacing:-.02em;margin-bottom:10px}.tgc p{max-width:46ch}
+
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:clamp(24px,4vw,64px)}
+.qa{display:grid;gap:10px}
+.qa details{background:#fff;border-radius:20px;padding:0 22px;interpolate-size:allow-keywords}
+.qa summary{text-decoration:none;list-style:none;justify-content:space-between;gap:16px;min-height:64px;font-weight:700;font-size:18px;line-height:1.3;padding:12px 0}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(currentColor 0 0) center/100% 3px no-repeat,linear-gradient(currentColor 0 0) center/3px 100% no-repeat;transition:rotate .3s var(--out)}
+.qa [open] summary::after{rotate:45deg}
+.qa details::details-content{height:0;overflow:clip;transition:height .35s var(--out),content-visibility .35s allow-discrete}
+.qa details[open]::details-content{height:auto}
+.qa p{max-width:62ch;padding-bottom:20px}
+
+#faq{border-radius:var(--R);margin:0 var(--gap)}
+footer{background:var(--amber);color:var(--ink);border-radius:var(--R);margin:var(--gap)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding-top:clamp(48px,7vw,88px);padding-bottom:36px}
+footer .big a{display:block;font-weight:800;font-size:clamp(26px,3vw,38px);line-height:1.25;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+footer .big a:hover{text-decoration:underline;text-decoration-thickness:3px}
+footer .big{margin-top:18px}
+.ic{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-self:center}
+.ic a{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;text-decoration:none;font-weight:700;font-size:14px;line-height:1.25}
+.ic i{display:grid;place-items:center;width:76px;height:76px;border-radius:24px;background:var(--ink);color:var(--amber);transition:scale .25s var(--out),background .2s}
+.ic a:hover i{scale:1.07;background:#000}
+.ic svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+footer :focus-visible{outline-color:var(--ink)}
+.end{grid-column:1/-1;font-size:14px;border-top:1px solid #b57a1c;padding-top:18px}
+
+@media(max-width:1240px){nav{display:none}}
+@media(max-width:900px){
+ .look{position:static}
+ .tool,.faq,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ :root{--gap:8px;--R:24px}
+ header .wrap{height:58px;padding:0 6px 0 16px;gap:10px}
+ .shot{min-height:min(620px,78svh);align-items:flex-end}.shot img,.shot canvas{object-position:88% 0}
+ .shot::after{background:linear-gradient(transparent 22%,rgba(24,19,17,.6) 52%,rgba(24,19,17,.92))}
+ .shot .wrap{padding:230px 18px 66px}.shot .btn.line{display:none}.shot .sub{margin:14px 0 20px}
+ .offer{margin-top:-44px;width:calc(100% - 20px);padding-bottom:14px}
+ .clock{width:100%}.clock ol{justify-content:space-between}
+ .facts ul{grid-template-columns:1fr 1fr}
+ .wall-g>*,.wall-g>.h{grid-column:span 6;height:44vw}.wall-g>.f,.wall-g .you{grid-column:1/-1;height:62vw}
+ .wall-g button span{font-size:13px;padding:30px 10px 9px}
+ .tm{grid-template-columns:minmax(0,1fr)}.tm div{padding:36px 16px 44px}
+ header .chip{display:none}
+ .bar{position:sticky;bottom:0;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;font-size:14px;line-height:1.35;border-radius:20px 20px 0 0}
+ .bar b{color:var(--amber);font-size:16px}.bar strong{flex:none;border-radius:99px;background:var(--amber);color:var(--ink);padding:13px 18px}
+ .made{grid-template-columns:minmax(0,1fr)}.x3d{--d:58px;height:370px}.obj{--W:190px;transform:translate(6%,-9%) rotateX(-20deg) rotateY(-36deg)}.duo img{height:140px}
+ .steps{grid-template-columns:1fr 1fr}.ways,.ship{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+ .ic{gap:8px}.ic i{width:64px;height:64px;border-radius:20px}.ic a{font-size:13px}
+ .opens thead th{font-size:13px;letter-spacing:-.02em}.opens tr>:first-child{width:62px}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.steps li::before{grid-row:1/3}
+ .acts .btn,.sheet .btn{width:100%}.sw label{width:52px;height:52px}.logo img{width:118px;height:auto}.tel{padding:11px 14px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#top" aria-label="Termo Stone, на початок"><svg viewBox="0 0 173 188" aria-hidden="true"><path fill="#7a7b7b" d="M86 0 173 60 129 92 86 68 43 92 0 60z"/><path fill="#fbb034" d="M0 60 86 121 173 60v68l-87 60L0 128z"/></svg><img src="img/wordmark.png" width="151" height="14" alt=""><b title="Зареєстрована торговельна марка">®</b></a>
+ <nav aria-label="Розділи"><a href="#works">Роботи</a><a href="#price">Колір і ціна</a><a href="#panel">Панель</a><a href="#install">Монтаж</a><a href="#faq">Питання</a></nav>
+ <a class="chip" href="#price" data-promo></a>
+ <a class="tel" href="tel:+380687723320">068 772 33 20</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <div class="shot" id="shot"><img id="photo" src="img/hero.jpg" alt="Фасад із коричневих термопанелей Termo Stone під камінь: кут із рустами та вікно у світлому обрамленні">
+  <div class="wrap">
+   <h1 id="h1">Термопанелі за цінами цього року</h1>
+   <p class="sub" id="sub">Замовляйте до <span id="until">31 грудня</span>, монтуйте навесні. Готові панелі можуть зберігатися у нас.</p>
+   <div class="acts"><a class="btn" href="#price" id="cta">Порахувати за цією ціною</a><a class="btn line" href="#works">Подивитися роботи</a></div>
+  </div></div>
+ <div class="offer"><div>
+  <div class="cost"><div><b id="c5"></b><span>грн/м²<br>утеплювач 5 см</span></div><div><b id="c10"></b><span>грн/м²<br>утеплювач 10 см</span></div></div>
+  <div class="clock" data-promo role="timer" aria-label="Час до кінця акції"><p>До кінця акції залишилось</p><ol><li><b id="cd"></b><span id="cdw"></span></li><li><b id="ch"></b>год</li><li><b id="cm"></b>хв</li><li><b id="cs"></b>с</li></ol></div>
+ </div></div>
+</section>
+<section class="facts" aria-label="Коротко про нас"><ul class="wrap">
+ <li><b>Зареєстрована ТМ</b>Termo Stone®, свідоцтво №&nbsp;370975</li>
+ <li><b>Власне виробництво</b>Добровеличківка, з 2019 року</li>
+ <li><b>Зберігання до весни</b>у вас або у нас на виробництві</li>
+ <li><b>14 робочих днів</b>виготовлення, без мінімального замовлення</li>
+</ul></section>
+
+<section class="band" id="works" style="padding-bottom:0"><div class="wrap">
+ <h2>Була стара цегла. Став фасад під камінь</h2>
+ <p class="lead">Наші фасади на приватних будинках, входах і перших поверхах. Натисніть на фото, щоб роздивитися.</p></div>
+ <div class="wall-g" id="gal"></div>
+ <dialog id="dlg" aria-label="Фото об'єкта"><img id="dimg" alt=""><form method="dialog"><span id="dcap"></span><button class="btn">Закрити</button></form></dialog>
+</section>
+
+<section class="band pick" id="price"><div class="wrap">
+ <h2>Зберіть свій фасад і дізнайтеся ціну</h2>
+ <p class="lead">Оберіть колір, і він одразу з’явиться на фото нашого справжнього об’єкта.</p>
+ <div class="tool">
+  <div class="look">
+   <canvas id="wall" width="1530" height="1260" role="img" aria-label="Фото будинку, фасад якого показано в обраних кольорах"></canvas>
+   <fieldset><legend>Стіна: <span id="n1"></span></legend><div class="sw" id="s1"></div></fieldset>
+   <fieldset><legend>Кути, цоколь, вікна: <span id="n2"></span></legend><div class="sw" id="s2"></div></fieldset>
+   <p class="hint">Кольори на фото змінено на комп’ютері. Це лише частина палітри, а екран трохи змінює відтінок, тому остаточний колір узгоджуйте за зразком.</p>
+  </div>
+  <form class="sheet" id="f">
+   <fieldset><legend>Товщина утеплювача</legend><div class="seg">
+    <label><input type="radio" name="t" id="t5" value="5"><b>5 см</b><span id="p5"></span></label>
+    <label><input type="radio" name="t" id="t10" value="10" checked><b>10 см</b><span id="p10"></span></label></div></fieldset>
+   <label class="lab" for="area">Площа стін без вікон і дверей, м²</label>
+   <input class="num" id="area" type="number" inputmode="decimal" min="1" max="5000" step="any" value="100">
+   <details id="det"><summary>Не знаю площу, порахувати за розмірами</summary>
+    <div class="dims two">
+     <label>Довжина всіх стін, м<input class="num" id="per" type="number" inputmode="decimal" min="0" step="any" placeholder="40"></label>
+     <label>Висота стін, м<input class="num" id="hgt" type="number" inputmode="decimal" min="0" step="any" placeholder="3"></label>
+    </div></details>
+   <fieldset class="opens"><legend>Вікна й двері для відкосів</legend><p>Відкоси рахуються окремо від панелей. Якщо розміри різні, впишіть середні.</p>
+    <table><thead><tr><th scope="col"><span hidden>Проріз</span></th><th scope="col">Кількість</th><th scope="col">Ширина, м</th><th scope="col">Висота, м</th></tr></thead><tbody>
+     <tr><th scope="row">Вікна</th><td><input class="num" id="wq" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Кількість вікон"></td><td><input class="num" id="ww" type="number" inputmode="decimal" min="0" step="any" value="1.3" aria-label="Ширина вікна, м"></td><td><input class="num" id="wh" type="number" inputmode="decimal" min="0" step="any" value="1.4" aria-label="Висота вікна, м"></td></tr>
+     <tr><th scope="row">Двері</th><td><input class="num" id="dq" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Кількість дверей"></td><td><input class="num" id="dw" type="number" inputmode="decimal" min="0" step="any" value="0.9" aria-label="Ширина дверей, м"></td><td><input class="num" id="dh" type="number" inputmode="decimal" min="0" step="any" value="2.1" aria-label="Висота дверей, м"></td></tr>
+    </tbody></table>
+    <p class="lab" id="depl" style="margin:16px 0 8px;font-size:16px">Глибина відкосу</p><div class="seg three" role="radiogroup" aria-labelledby="depl">
+     <label><input type="radio" name="dep" id="dep11" value="11" checked><b>11 см</b><span id="r11"></span></label><label><input type="radio" name="dep" id="dep19" value="19"><b>19 см</b><span id="r19"></span></label><label><input type="radio" name="dep" id="dep0" value="0"><b>Інша</b><span>окремо</span></label></div>
+    <p style="margin:8px 0 0">Ціна за 0,5 метра, від <span class="rr0"></span> до <span class="rr1"></span> грн залежно від глибини. Глибші за 19 см рахуємо індивідуально.</p></fieldset>
+   <div class="sum"><output id="tot" aria-live="off"></output><p id="expl" aria-live="polite"></p><p class="rev"><span id="rl"></span><span id="rp"></span></p></div>
+   <div class="acts"><button class="btn" id="copy" type="submit">Скопіювати запит</button><a class="btn line" id="tg" href="https://t.me/termostone2019">Написати в Telegram</a></div>
+   <p id="said" role="status"></p>
+   <textarea id="req" rows="6" readonly hidden aria-label="Текст запиту"></textarea>
+  </form>
+ </div>
+</div></section>
+
+<section class="band" id="panel"><div class="wrap made">
+ <div class="x3d" id="x3d" role="img" aria-label="Панель у розрізі: спереду декоративний шар із кам'яної крихти, за ним утеплювач"><div class="obj"><div class="box foam"><i class="fr"></i><i class="rt"></i><i class="tp"></i></div><div class="box coat"><i class="fr"></i><i class="rt"></i><i class="tp"></i></div></div>
+  <p class="a">Декоративний шар<span>кам'яна крихта</span></p><p class="b">Утеплювач<span>5 або 10 см</span></p></div>
+ <div class="txt"><h2>Утеплювач і камінь в одній панелі</h2>
+  <p class="lead">Основа з пінопласту, зверху декоративний шар із мармурової чи кварцової крихти. З неї складається і колір, і малюнок каменю.</p>
+  <dl class="spec">
+   <div><dt>Розмір</dt><dd>1000 × 500 мм</dd></div>
+   <div><dt>Утеплювач</dt><dd>5 або 10 см</dd></div>
+   <div><dt>Вага</dt><dd>до 4 кг/м²</dd></div>
+   <div><dt>Вигляд</dt><dd>однотон або малюнок каменю</dd></div>
+   <div><dt>Відкоси</dt><dd>теплі, у колір фасаду</dd></div>
+  </dl>
+  <div class="duo"><img src="img/sand.jpg" alt="Кольорова крихта на аркуші утеплювача" loading="lazy"><img src="img/stack.jpg" alt="Готові панелі різної товщини у цеху" loading="lazy"></div></div>
+</div></section>
+
+<section class="tm" id="tm"><img src="img/tm.jpg" alt="Свідоцтво на торговельну марку № 370975 на тлі стіни з термопанелей" loading="lazy">
+ <div><h2>Termo Stone® офіційно зареєстрована</h2><p class="no">Свідоцтво № 370975</p><p>Торговельну марку внесено до Державного реєстру України 17 вересня 2025 року. Ви замовляєте напряму у виробника, який відповідає за свою назву.</p></div></section>
+
+<section class="band go" id="install"><div class="wrap">
+ <h2>Ви купуєте панелі, а монтаж обираєте самі</h2>
+ <div class="ways">
+  <div><h3>Самостійно</h3><p>Панелі можна змонтувати власноруч, якщо є мінімальні будівельні навички.</p></div>
+  <div><h3>Ваша бригада</h3><p>Маєте своїх будівельників? Можемо навчити їх працювати з нашими панелями.</p></div>
+  <div><h3>За домовленістю з нами</h3><p>Наш монтаж можливий за попередньою домовленістю. У ціну панелей він не входить.</p></div>
+ </div>
+ <div class="ship">
+  <div><h3>Самовивіз</h3><p>Готові панелі можна забрати з виробництва у Добровеличківці.</p></div>
+  <div><h3>Доставка за ваш рахунок</h3><p>Доставка можлива, у ціну панелей вона не входить. Спосіб і вартість узгоджуємо окремо.</p></div>
+  <div><h3>Зберігання до весни</h3><p>Готові панелі можуть чекати на монтаж у вас або у нас на виробництві.</p></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Як замовити</h2>
+ <ol class="steps">
+  <li><h3>Надішліть фото й розміри</h3><p>Вистачить фото будинку, населеного пункту та приблизної площі стін.</p></li>
+  <li><h3>Оберіть колір</h3><p>Узгодимо відтінок стіни, кутів, цоколя та відкосів.</p></li>
+  <li><h3>Узгодьте деталі</h3><p>Менеджер назве повну вартість і умови передоплати.</p></li>
+  <li><h3>Отримайте панелі</h3><p>Виготовимо за 14 робочих днів. Заберіть їх самі, замовте доставку за свій рахунок або залиште у нас до весни.</p></li>
+ </ol>
+ <div class="tgc" id="channel"><div><h3>Ще не готові замовляти?</h3><p>Підпишіться на наш Telegram-канал. Там наші роботи, кольори, ціни та поради з монтажу.</p></div><a class="btn" href="https://t.me/termo_stone">Підписатися на канал</a></div>
+</div></section>
+
+<section class="band" id="faq" style="background:var(--mist)"><div class="wrap faq">
+ <h2>Часті питання</h2>
+ <div class="qa" id="qa">
+  <details name="q" open><summary>Що входить у ціну за м²?</summary><p>Самі термопанелі. Відкоси мають окрему ціну: від <span class="rr0"></span> до <span class="rr1"></span> грн за 0,5 метра залежно від глибини, їх можна порахувати в калькуляторі. Кути рахуємо окремо. Доставка за рахунок замовника, монтаж за домовленістю.</p></details>
+  <details name="q"><summary>Чи можна замовити взимку, а монтувати навесні?</summary><p>Так. Клеї та затирки для швів зазвичай потребують температури від +5 °C, тому зима зручна для замовлення, а тепла пора для монтажу. До весни панелі можуть зберігатися у вас або у нас.</p></details>
+  <details name="q"><summary>Яке мінімальне замовлення?</summary><p>Мінімуму немає. Можна замовити панелі на весь будинок, на одну стіну чи лише на цоколь.</p></details>
+  <details name="q"><summary>Чи є сертифікат?</summary><p>Так, на утеплювач є сертифікат.</p></details>
+  <details name="q"><summary>5 чи 10 см: що обрати?</summary><p>Товстіший утеплювач краще тримає тепло, а різниця в ціні <span id="diff"></span> грн за м². Для конкретних стін порадимо після фото.</p></details>
+  <details name="q"><summary>Чи можна зробити свій колір?</summary><p>Так, панелі виготовляємо на замовлення. Надішліть фото фасаду, який вам подобається.</p></details>
+ </div>
+</div></section>
+</main>
+
+<footer id="contacts"><div class="wrap">
+ <div><h2>Напишіть або зателефонуйте</h2><p class="big"><a href="tel:+380687723320">068 772 33 20</a></p></div>
+ <ul class="ic">
+  <li><a href="tel:+380687723320"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.4 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.300 1.800.600 2.800.700a2 2 0 0 1 1.700 2z"/></svg></i>Подзвонити</a></li>
+  <li><a href="https://t.me/termostone2019"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.500 3.500 2.500 11l6 2.200L18 6.500l-7 8v5.500l3.200-3.800 4.300 3.300z"/></svg></i>Написати в Telegram</a></li>
+  <li><a href="https://t.me/termo_stone"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l9 4.500v-15L7 9H4a1 1 0 0 0-1 1zM7.500 15l1.300 5h2.700l-1.200-3.800M19.500 9.200a4 4 0 0 1 0 5.600"/></svg></i>Telegram-канал</a></li>
+  <li><a href="https://www.instagram.com/termo.stone2019/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.200 6.800h.01"/></svg></i>Instagram</a></li>
+ </ul>
+ <p class="end">Termo Stone®, свідоцтво № 370975. Смт Добровеличківка, Кіровоградська область</p>
+</div></footer>
+<a class="bar" href="#price" data-promo><span><b id="bd"></b><br>від <span id="bp"></span> грн/м²</span><strong>Порахувати</strong></a>
+
+<script>
+{
+// ===== Тут змінюються ціни та дата акції =====
+const PRICE = {5: 780, 10: 880};      // грн за м², лише панелі
+const PROMO_UNTIL = '2026-12-31';     // останній день акції; після нього жовта смуга зникає сама
+const REVEAL = {11: 140, 19: 170};    // відкоси: глибина в см і ціна в грн за 0,5 метра
+const REVEAL_RANGE = [100, 220];      // від і до, грн за 0,5 метра
+const TG = 'termostone2019';
+// ==============================================
+const $=i=>document.getElementById(i), fmt=n=>Math.round(n).toLocaleString('uk-UA');
+const [y,m,d]=PROMO_UNTIL.split('-').map(Number), END=new Date(PROMO_UNTIL+'T23:59:59+02:00');
+const promo=new Date()<END, dn=n=>n%10===1&&n%100!==11?'день':[2,3,4].includes(n%10)&&![12,13,14].includes(n%100)?'дні':'днів';
+$('until').textContent=new Date(y,m-1,d).toLocaleDateString('uk-UA',{day:'numeric',month:'long'});
+$('c5').textContent=PRICE[5];$('c10').textContent=PRICE[10];$('bp').textContent=PRICE[5];
+$('p5').textContent=PRICE[5]+' грн/м²';$('p10').textContent=PRICE[10]+' грн/м²';$('diff').textContent=PRICE[10]-PRICE[5];
+for(const k in REVEAL)$('r'+k).textContent=REVEAL[k]+' грн';
+[0,1].forEach(i=>document.querySelectorAll('.rr'+i).forEach(e=>e.textContent=REVEAL_RANGE[i]));
+if(!promo){document.querySelectorAll('[data-promo]').forEach(e=>e.hidden=true);$('h1').textContent='Теплий фасад під камінь для вашого будинку';$('sub').textContent='Утеплення й новий вигляд стін одним матеріалом. Актуальну ціну підтвердить менеджер.';$('cta').textContent='Порахувати вартість'}
+else{const tick=()=>{const l=Math.max(0,END-Date.now())/1000|0,D=l/86400|0,p=n=>String(n).padStart(2,'0');
+ $('cd').textContent=D;$('cdw').textContent=dn(D);$('ch').textContent=p(l/3600%24|0);$('cm').textContent=p(l/60%60|0);$('cs').textContent=p(l%60);
+ const t=D?`Ще ${D} ${dn(D)} за ціною ${y} року`:`Останній день за ціною ${y} року`;for(const e of[document.querySelector('.chip'),$('bd')])if(e.textContent!==t)e.textContent=t;
+ if(!l)location.reload()};tick();setInterval(tick,1000)}
+
+// стіна з фото: ряди зсунуті, як панелі на фасаді. h = пів панелі, f = на всю ширину телефона
+const works=[
+ ['n-graphite','','Перший поверх у графіті','20% 50%'],['n-ochre','f','Охристий будинок із коричневими кутами'],['n-grey','','Двоповерхова стіна в сірому','50% 38%'],
+ ['n-porch','h','Окремий вхід','50% 60%'],['house','f','Будинок з мансардою'],['n-red','','Панель під червоний камінь','30% 50%'],['n-corner','h','Пісочна стіна, чорні кути'],
+ ['door','','Вхідна група'],['beige','f','Контрастні кути й цоколь'],['wall','','Липняжка: було і стало','30% 50%'],
+ ['corner','h','Кут із рустами'],['orange','','Два малюнки на одній стіні','20% 50%'],0,['green','h','Під зелений мармур','50% 45%']];
+$('gal').innerHTML=works.map((w,i)=>w?`<button type="button" class="${w[1]}" data-i="${i}"><img src="img/${w[0]}.jpg" alt="" loading="lazy" style="object-position:${w[3]||'50% 50%'}"><span>${w[2]}</span></button>`:`<a class="you" href="#price"><strong>Наступним може бути ваш будинок</strong><u>Підібрати колір</u></a>`).join('');
+// ===== Анімації. Без JS або з вимкненими анімаціями все видно одразу =====
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches, ease=t=>1-(1-t)**3;
+// фото на першому екрані складається з панелей поверх старої цегли
+if(!calm){const im=$('photo'),lay=()=>{
+ const box=$('shot'),W=box.clientWidth,H=box.clientHeight,k=Math.min(2,devicePixelRatio||1),c=document.createElement('canvas'),x=c.getContext('2d');
+ c.width=W*k;c.height=H*k;x.scale(k,k);im.after(c);
+ const S=Math.max(W/im.naturalWidth,H/im.naturalHeight),[px,py]=getComputedStyle(im).objectPosition.split(' ').map(v=>parseFloat(v)/100),ox=(W-im.naturalWidth*S)*px,oy=(H-im.naturalHeight*S)*py;
+ const old=document.createElement('canvas');old.width=c.width;old.height=c.height;const o=old.getContext('2d');o.scale(k,k);o.fillStyle='#8d857b';o.fillRect(0,0,W,H);
+ let n=9;const rnd=()=>(n=n*16807%2147483647)/2147483647,bw=W<700?52:74,bh=bw*.3;
+ for(let y=0,q=0;y<H;y+=bh,q++)for(let X=-(q%2)*bw/2;X<W;X+=bw){o.fillStyle=`hsl(${12+rnd()*10} ${22+rnd()*14}% ${38+rnd()*14}%)`;o.fillRect(X+1.5,y+1.5,bw-3,bh-3)}
+ const w=W<700?W/2.4:W/6,h=w/2,T=[];
+ for(let q=0;q*h<H;q++)for(let X=-(q%2)*w/2;X<W;X+=w)T.push([X,H-(q+1)*h,q*150+Math.max(0,X)/W*520]);
+ const all=Math.max(...T.map(t=>t[2]))+460;let t0;
+ const step=now=>{t0??=now;const e=now-t0-250;x.drawImage(old,0,0,W,H);
+  for(const pass of[0,1])for(const[X,Y,d]of T){const p=(e-d)/460;if(p<=0||(p<1)!==!!pass)continue;const a=ease(Math.min(1,p)),z=1+(1-a)*.32;
+   x.save();x.globalAlpha=Math.min(1,p*3);x.translate(X+w/2,Y+h/2-(1-a)*34);x.scale(z,z);
+   if(p<1){x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=30*(1-a)*k;x.shadowOffsetY=26*(1-a)*k;x.fillStyle='#5b3423';x.fillRect(-w/2,-h/2,w,h);x.shadowColor='transparent'}
+   x.beginPath();x.rect(-w/2-.4,-h/2-.4,w+.8,h+.8);x.clip();x.drawImage(im,ox-X-w/2,oy-Y-h/2,im.naturalWidth*S,im.naturalHeight*S);x.restore()}
+  if(e<all&&box.clientWidth===W)requestAnimationFrame(step);else c.remove()};
+ requestAnimationFrame(step)};
+ im.complete&&im.naturalWidth?lay():im.addEventListener('load',lay,{once:true})}
+// фото робіт стають у ряд, коли до них догортали
+if(!calm&&'IntersectionObserver'in self){const io=new IntersectionObserver(es=>{es.filter(e=>e.isIntersecting).forEach((e,i)=>{io.unobserve(e.target);setTimeout(()=>e.target.classList.remove('wait'),i*90)})},{rootMargin:'0px 0px -6% 0px'});
+ for(const e of $('gal').children)if(e.getBoundingClientRect().top>innerHeight){e.classList.add('wait');io.observe(e)}}
+// панель розкривається на шари під час гортання
+if(!calm){const b=$('x3d'),f=()=>{const q=b.getBoundingClientRect(),p=(innerHeight-q.top)/(innerHeight*.5+q.height*.5)-.35;b.style.setProperty('--o',ease(Math.min(1,Math.max(0,p/.6))).toFixed(3))};f();addEventListener('scroll',f,{passive:true});addEventListener('resize',f)}
+// число плавно доходить до нового значення
+let shown=0,roll=0;const count=(n,tail)=>{cancelAnimationFrame(roll);const a=shown,el=$('tot');shown=n;if(calm||!a||a===n||document.hidden){el.textContent=fmt(n)+tail;return}
+ let t0;const s=now=>{t0??=now;const p=Math.min(1,(now-t0)/450);el.textContent=fmt(a+(n-a)*ease(p))+tail;if(p<1)roll=requestAnimationFrame(s)};roll=requestAnimationFrame(s)};
+
+$('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const w=works[b.dataset.i];$('dimg').src=`img/${w[0]}.jpg`;$('dimg').alt=$('dcap').textContent=w[2];$('dlg').showModal()});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+
+const cols=[['31','#a07e53','Однотон 31, пісочний'],['67','#a67c14','Однотон 67, гірчичний'],['33','#a2553f','Однотон 33, теракотовий'],['60','#684833','Однотон 60, коричневий'],['66','#5a2318','Однотон 66, червоно-бурий'],['65','#3d1a17','Однотон 65, темно-вишневий'],['62','#a0a19f','Однотон 62, світло-сірий'],['32','#565755','Однотон 32, графітовий'],
+ ['m22',0,'Малюнок 22, бежевий камінь'],['m7',0,'Малюнок 7, пісковик'],['m21',0,'Малюнок 21, коричневий камінь'],['m17',0,'Малюнок 17, світлий мармур'],['m14',0,'Малюнок 14, темний мармур'],['m6',0,'Малюнок 6, сірий камінь']];
+const by=Object.fromEntries(cols.map(c=>[c[0],c])), pics={};
+const sw=(p,def)=>cols.map(([k,c,t])=>`<label title="${t}" style="background:${c||`url(img/t${k.slice(1)}.jpg) center/cover`}"><input type="radio" name="${p}" id="${p}-${k}" value="${k}" aria-label="${t}"${k===def?' checked':''}></label>`).join('');
+$('s1').innerHTML=sw('w','m22');$('s2').innerHTML=sw('c','65');
+const val=n=>document.querySelector(`input[name=${n}]:checked`).value;
+
+// Фото справжнього будинку: house.jpg без кольору панелей, wall/trim.webp це світлотінь і маска стіни та кутів,
+// t*.jpg це малюнки каменю, розкладені по швах цього фасаду. Q: панелі в кадрі (4 кути й затримка появи)
+const cv=$('wall'),g=cv.getContext('2d'),VW=1530,VH=1260,Q=[[-10,1031,97,1069,97,963,-10,934,0],[97,1069,225,1115,225,998,97,963,19],[225,1115,381,1171,381,1041,225,998,45],[381,1171,564,1236,564,1091,381,1041,76],[-57,921,41,948,41,846,-57,828,75],[41,948,157,980,157,869,41,846,83],[157,980,299,1018,299,896,157,869,106],[299,1018,473,1066,473,929,299,896,134],[473,1066,564,1091,564,947,473,929,169],[-10,837,97,857,97,751,-10,739,150],[97,857,225,882,225,765,97,751,169],[225,882,381,912,381,782,225,765,195],[381,912,564,947,564,802,381,782,226],[-57,734,41,745,41,644,-57,641,225],[41,745,157,758,157,647,41,644,233],[157,758,299,773,299,650,157,647,256],[299,773,473,792,473,655,299,650,284],[473,792,564,802,564,657,473,655,319],[-10,642,97,645,97,539,-10,545,300],[97,645,225,648,225,532,97,539,319],[225,648,381,652,381,523,225,532,345],[381,652,564,657,564,513,381,523,376],[-57,548,41,542,41,441,-57,454,375],[41,542,157,536,157,425,41,441,383],[157,536,299,528,299,405,157,425,406],[299,528,473,518,473,381,299,405,434],[473,518,564,513,564,368,473,381,469],[-10,448,97,433,97,327,-10,351,450],[97,433,225,415,225,299,97,327,469],[225,415,381,393,381,264,225,299,495],[381,393,564,368,564,223,381,264,526],[-57,361,41,339,41,238,-57,268,525],[41,339,157,313,157,202,41,238,533],[157,313,299,282,299,160,157,202,556],[299,282,473,244,473,107,299,160,584],[569,1378,745,1301,745,1170,569,1234,113],[745,1301,891,1237,891,1117,745,1170,149],[891,1237,1015,1183,1015,1072,891,1117,178],[1015,1183,1121,1136,1121,1034,1015,1072,203],[1121,1136,1213,1096,1213,1001,1121,1034,224],[1213,1096,1293,1061,1293,971,1213,1001,242],[1293,1061,1364,1030,1364,946,1293,971,258],[1364,1030,1428,1003,1428,923,1364,946,272],[1428,1003,1484,978,1484,902,1428,923,285],[564,1236,661,1201,661,1064,564,1092,187],[661,1201,821,1143,821,1018,661,1064,207],[821,1143,955,1094,955,979,821,1018,239],[955,1094,1070,1053,1070,946,955,979,266],[1070,1053,1169,1017,1169,918,1070,946,289],[1169,1017,1255,986,1255,893,1169,918,308],[1255,986,1330,958,1330,871,1255,893,326],[1330,958,1397,934,1397,852,1330,871,341],[1397,934,1457,912,1457,835,1397,852,354],[564,1092,569,1091,569,947,564,948,262],[569,1091,745,1040,745,909,569,947,263],[745,1040,891,998,891,878,745,909,299],[891,998,1015,962,1015,852,891,878,328],[1015,962,1121,931,1121,829,1015,852,353],[1121,931,1213,905,1213,809,1121,829,374],[1213,905,1293,882,1293,792,1213,809,392],[1293,882,1364,861,1364,777,1293,792,408],[1364,861,1428,843,1428,763,1364,777,422],[1428,843,1484,827,1484,751,1428,763,435],[564,948,661,927,661,791,564,804,337],[661,927,821,893,821,768,661,791,357],[821,893,955,864,955,750,821,768,389],[955,864,1070,840,1070,734,955,750,416],[1070,840,1169,819,1169,720,1070,734,439],[1169,819,1255,800,1255,708,1169,720,458],[1255,800,1330,784,1330,697,1255,708,476],[1330,784,1397,770,1397,688,1330,697,491],[1397,770,1457,757,1457,680,1397,688,504],[564,804,569,804,569,660,564,660,412],[569,804,745,779,745,648,569,660,413],[745,779,891,759,891,639,745,648,449],[891,759,1015,741,1015,631,891,639,478],[1015,741,1121,726,1121,624,1015,631,503],[1121,726,1213,714,1213,618,1121,624,524],[1213,714,1293,702,1293,613,1213,618,542],[1293,702,1364,693,1364,608,1293,613,558],[1364,693,1428,684,1428,604,1364,608,572],[1428,684,1484,676,1484,600,1428,604,585],[564,660,661,654,661,517,564,516,487],[661,654,821,644,821,519,661,517,507],[821,644,955,635,955,520,821,519,539],[955,635,1070,627,1070,521,955,520,566],[1070,627,1169,621,1169,522,1070,521,589],[1169,621,1255,615,1255,523,1169,522,608],[1255,615,1330,610,1330,523,1255,523,626],[1330,610,1397,606,1397,524,1330,523,641],[1397,606,1457,602,1457,525,1397,524,654],[564,516,569,516,569,373,564,372,562],[569,516,745,518,745,387,569,373,563],[745,518,891,519,891,400,745,387,599],[891,519,1015,521,1015,410,891,400,628],[1015,521,1121,521,1121,419,1015,410,653],[1121,521,1213,522,1213,427,1121,419,674],[1213,522,1293,523,1293,433,1213,427,692],[1293,523,1364,524,1364,439,1293,433,708],[1364,524,1428,524,1428,445,1364,439,722],[1428,524,1484,525,1484,449,1428,445,735],[564,372,661,380,661,244,564,229,637],[661,380,821,394,821,269,661,244,657],[821,394,955,405,955,290,821,269,689],[955,405,1070,415,1070,308,955,290,716],[1070,415,1169,423,1169,324,1070,308,739],[1169,423,1255,430,1255,338,1169,324,758],[1255,430,1330,436,1330,350,1255,338,776],[1330,436,1397,442,1397,360,1330,350,791],[1397,442,1457,447,1457,370,1397,360,804]];
+const pic=n=>pics[n]??=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src='img/v/'+n});
+const mk=()=>{const c=document.createElement('canvas');c.width=VW;c.height=VH;return c},tmp=mk(),tx=tmp.getContext('2d'),now_=mk();
+let drawn=false,turn=0,relay=0;
+async function paint(){
+ const my=++turn,ks=[val('w'),val('c')];
+ try{
+  const[h,...m]=await Promise.all(['house.jpg','wall.webp','trim.webp'].map(pic)),t=await Promise.all(ks.map(k=>by[k][1]||pic('t'+k.slice(1)+'.jpg')));
+  if(my!==turn)return;
+  const old=drawn?mk():0;if(old)old.getContext('2d').drawImage(cv,0,0);
+  const n=now_.getContext('2d');n.drawImage(h,0,0);
+  m.forEach((mask,i)=>{tx.globalCompositeOperation='source-over';if(typeof t[i]==='string'){tx.fillStyle=t[i];tx.fillRect(0,0,VW,VH)}else tx.drawImage(t[i],0,0);
+   tx.globalCompositeOperation='multiply';tx.drawImage(mask,0,0);tx.globalCompositeOperation='destination-in';tx.drawImage(mask,0,0);n.drawImage(tmp,0,0)});
+  cancelAnimationFrame(relay);drawn=true;
+  if(calm||!old){g.drawImage(now_,0,0);return}
+  // новий колір лягає панель за панеллю, знизу вгору
+  let t0;const quad=q=>{g.moveTo(q[0],q[1]);g.lineTo(q[2],q[3]);g.lineTo(q[4],q[5]);g.lineTo(q[6],q[7]);g.closePath()},end=Math.max(...Q.map(q=>q[8]))+260;
+  const step=T=>{t0??=T;const e=T-t0;if(e>=end){g.drawImage(now_,0,0);return}
+   g.drawImage(old,0,0);g.save();g.beginPath();for(const q of Q)if(e>=q[8]+240)quad(q);g.clip();g.drawImage(now_,0,0);g.restore();
+   for(const q of Q){const p=(e-q[8])/240;if(p<=0||p>=1)continue;g.save();g.globalAlpha=p;g.beginPath();quad(q);g.clip();g.drawImage(now_,0,-22*(1-ease(p)));g.restore()}
+   relay=requestAnimationFrame(step)};relay=requestAnimationFrame(step);
+ }catch{$('said').textContent='Фото будинку не завантажилося. Оновіть сторінку.'}
+}
+let msg='',own=false;                 // own: площу вписали вручну після розмірів
+const num=i=>Math.max(0,parseFloat($(i).value)||0), dec=n=>(Math.round(n*10)/10).toLocaleString('uk-UA');
+// відкоси: два боки й верх кожного вікна та дверей
+const reveal=()=>num('wq')*(num('ww')+2*num('wh'))+num('dq')*(num('dw')+2*num('dh'));
+function calc(){
+ const t=val('t'),a=parseFloat($('area').value),ok=a>0,m=reveal(),dep=val('dep'),rc=Math.round(m*2*(REVEAL[dep]||0));
+ $('rl').textContent=m?`Відкоси: ${dec(m)} м`:'Відкоси';
+ $('rp').textContent=!m?'вкажіть вікна й двері':rc?fmt(rc)+' грн':'ціну назве менеджер';
+ $('n1').textContent=by[val('w')][2];$('n2').textContent=by[val('c')][2];
+ if(ok)count(a*PRICE[t]+rc,' грн');else{cancelAnimationFrame(roll);shown=0;$('tot').textContent='Вкажіть площу'}
+ $('expl').textContent=ok?`${a.toLocaleString('uk-UA')} м² × ${PRICE[t]} грн, це приблизно ${fmt(Math.ceil(a*2))} панелей без запасу на підрізку. ${rc?'Разом із відкосами, без монтажу й доставки.':'Лише панелі, без відкосів, монтажу й доставки.'}${promo?'':' Ціна орієнтовна, актуальну підтвердить менеджер.'}`:'Приблизного числа вистачить.';
+ msg=`Вітаю! Хочу порахувати термопанелі.\n${ok?'Площа стін: '+a.toLocaleString('uk-UA')+' м²\n':''}Утеплювач: ${t} см\nСтіна: ${by[val('w')][2]}\nКути й цоколь: ${by[val('c')][2]}${m?`\nВікна: ${num('wq')} шт., ${dec(num('ww'))} × ${dec(num('wh'))} м\nДвері: ${num('dq')} шт., ${dec(num('dw'))} × ${dec(num('dh'))} м\nВідкоси: приблизно ${dec(m)} м, глибина ${+dep?dep+' см':'інша'}`:''}${ok?'\nРозрахунок на сайті: '+fmt(a*PRICE[t]+rc)+(rc?' грн за панелі та відкоси':' грн за панелі без відкосів'):''}\nНаселений пункт: `;
+ $('tg').href=`https://t.me/${TG}?text=${encodeURIComponent(msg)}`;
+ if(!$('req').hidden)$('req').value=msg;
+}
+addEventListener('input',e=>{
+ const id=e.target.id;if(id==='area')own=true;if(id==='per'||id==='hgt')own=false;
+ if(!own&&['per','hgt','wq','ww','wh','dq','dw','dh'].includes(id)){const p=num('per'),h=num('hgt');if(p&&h)$('area').value=Math.max(1,Math.round((p*h-num('wq')*num('ww')*num('wh')-num('dq')*num('dw')*num('dh'))*10)/10)}
+ if(e.target.name==='w'||e.target.name==='c')paint();calc();$('said').textContent='';
+});
+$('f').addEventListener('submit',async e=>{e.preventDefault();
+ try{await navigator.clipboard.writeText(msg);$('said').textContent='Запит скопійовано. Вставте його в повідомлення та додайте фото будинку.'}
+ catch{$('req').hidden=false;$('req').value=msg;$('req').focus();$('req').select();$('said').textContent='Скопіюйте текст нижче й надішліть нам разом із фото будинку.'}});
+if('IntersectionObserver'in self){const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){o.disconnect();paint()}},{rootMargin:'1400px'});o.observe(cv)}else paint();
+calc();
+}
+</script>
+</body>
+</html>
